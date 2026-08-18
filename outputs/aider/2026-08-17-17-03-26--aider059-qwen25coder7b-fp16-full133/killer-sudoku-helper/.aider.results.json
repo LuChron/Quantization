@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/killer-sudoku-helper",
+    "testcase": "killer-sudoku-helper",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 14.47496485710144,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "ce2725589ae2ab53a8028f4a3b3f8a729f351d9a",
+            "4a55393422672f8d94789beb75a87b783965cf5d"
+        ],
+        [
+            "808967e253b09e46bc545c4cfc92474d62b8f073",
+            "c4a24b155fa0157895af6583679d2e2d8f8d2141"
+        ]
+    ]
+}

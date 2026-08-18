@@ -1,0 +1,26 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/prime-factors",
+    "testcase": "prime-factors",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 14.3203284740448,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "c77ea3ebd0eea33bbde07df60d16b3da2ff2d451",
+            "4f3d3feb84415bc77597addb557b5b24cbffa0e2"
+        ]
+    ]
+}

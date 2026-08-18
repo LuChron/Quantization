@@ -1,0 +1,148 @@
+{
+  "benchmark": "InterCode-Bash",
+  "purpose": "pipeline and baseline feasibility pilot only",
+  "seed": 20260814,
+  "sampling": "5 tasks sampled independently from each of fs1, fs2, fs3 and fs4",
+  "tasks": [
+    {
+      "instance_id": "intercode-bash-fs1-021",
+      "file_system": 1,
+      "task_index": 21,
+      "source_file": "nl2bash_fs_1.json",
+      "query_sha256": "ff8edf65de63e6c17bd19e022ae44d0efed0f82af1db31c6ac25d49807a5e2e5"
+    },
+    {
+      "instance_id": "intercode-bash-fs1-033",
+      "file_system": 1,
+      "task_index": 33,
+      "source_file": "nl2bash_fs_1.json",
+      "query_sha256": "87e82dabcd61c9e161d1935989b76a7cc962ec299ed86a51e64ca05d9f1d09fa"
+    },
+    {
+      "instance_id": "intercode-bash-fs1-038",
+      "file_system": 1,
+      "task_index": 38,
+      "source_file": "nl2bash_fs_1.json",
+      "query_sha256": "497b865a2c9044e8a837b1e12b127434b6614d09400e5b67b0c9b35b197334d1"
+    },
+    {
+      "instance_id": "intercode-bash-fs1-046",
+      "file_system": 1,
+      "task_index": 46,
+      "source_file": "nl2bash_fs_1.json",
+      "query_sha256": "7bde4b70b98644643167ab74059399e1fb4ecfa192d59dbcc798f5c542025fc5"
+    },
+    {
+      "instance_id": "intercode-bash-fs1-049",
+      "file_system": 1,
+      "task_index": 49,
+      "source_file": "nl2bash_fs_1.json",
+      "query_sha256": "ca14e3dd16056db784ca9eb00d52c07c31855f4ba0ce1665b3ece61983749850"
+    },
+    {
+      "instance_id": "intercode-bash-fs2-002",
+      "file_system": 2,
+      "task_index": 2,
+      "source_file": "nl2bash_fs_2.json",
+      "query_sha256": "3aede33cb628147f60dacc3c9ad36b9c01185ba3bce586a12b896f841b989f84"
+    },
+    {
+      "instance_id": "intercode-bash-fs2-023",
+      "file_system": 2,
+      "task_index": 23,
+      "source_file": "nl2bash_fs_2.json",
+      "query_sha256": "e7b7338604e100dc4e5206f71b8af16ad4dd02d23253f4f5e5066a90719f5907"
+    },
+    {
+      "instance_id": "intercode-bash-fs2-032",
+      "file_system": 2,
+      "task_index": 32,
+      "source_file": "nl2bash_fs_2.json",
+      "query_sha256": "6e56d77dd55a01e8299cc8f3e3fdae776ed169a075d5425b18a7fa807fdacc46"
+    },
+    {
+      "instance_id": "intercode-bash-fs2-047",
+      "file_system": 2,
+      "task_index": 47,
+      "source_file": "nl2bash_fs_2.json",
+      "query_sha256": "4ba6116e347940ab4575a3f8e5e613a457d6597556bd81ddaafd9ef94977bce5"
+    },
+    {
+      "instance_id": "intercode-bash-fs2-051",
+      "file_system": 2,
+      "task_index": 51,
+      "source_file": "nl2bash_fs_2.json",
+      "query_sha256": "660cb0f3d8ab3638fb5b1932b70f0bf3efc517567f86ad433d3aad2a666e7ed7"
+    },
+    {
+      "instance_id": "intercode-bash-fs3-003",
+      "file_system": 3,
+      "task_index": 3,
+      "source_file": "nl2bash_fs_3.json",
+      "query_sha256": "9c98995f2a1ca877aec3523ddb51d490f2850e02f977a60bce67134b202e2ec7"
+    },
+    {
+      "instance_id": "intercode-bash-fs3-036",
+      "file_system": 3,
+      "task_index": 36,
+      "source_file": "nl2bash_fs_3.json",
+      "query_sha256": "6c8d7491ca7ae35c1b108ae8bce34eadd2a886aa0575e85c8edfcf5f4b2be3fb"
+    },
+    {
+      "instance_id": "intercode-bash-fs3-041",
+      "file_system": 3,
+      "task_index": 41,
+      "source_file": "nl2bash_fs_3.json",
+      "query_sha256": "09a27568f417d08935d78fb7fac26b3de5f10e29c9501af61b409fd2a2c3b6e0"
+    },
+    {
+      "instance_id": "intercode-bash-fs3-051",
+      "file_system": 3,
+      "task_index": 51,
+      "source_file": "nl2bash_fs_3.json",
+      "query_sha256": "4cc2ea829bc29d823477575c33e8ddbc525e50f08137a90026d15133c18f3303"
+    },
+    {
+      "instance_id": "intercode-bash-fs3-055",
+      "file_system": 3,
+      "task_index": 55,
+      "source_file": "nl2bash_fs_3.json",
+      "query_sha256": "9920181f3e12fcea4072842c3bb2b748b4d2e6401f85e3a0f374f8d82b29ef4b"
+    },
+    {
+      "instance_id": "intercode-bash-fs4-003",
+      "file_system": 4,
+      "task_index": 3,
+      "source_file": "nl2bash_fs_4.json",
+      "query_sha256": "3ca33622d617375a36b822cddf585c371c6e1f4ae46e82a06554d382317290da"
+    },
+    {
+      "instance_id": "intercode-bash-fs4-013",
+      "file_system": 4,
+      "task_index": 13,
+      "source_file": "nl2bash_fs_4.json",
+      "query_sha256": "e564e9c6c8709408db300ccbcc3b46dd3caa161a78d45ec6085295a01add3940"
+    },
+    {
+      "instance_id": "intercode-bash-fs4-016",
+      "file_system": 4,
+      "task_index": 16,
+      "source_file": "nl2bash_fs_4.json",
+      "query_sha256": "043e3eec3771aab2ecd39157db2f2c7e626f953cdeeb3ef124c8b1e4ce4fb8db"
+    },
+    {
+      "instance_id": "intercode-bash-fs4-018",
+      "file_system": 4,
+      "task_index": 18,
+      "source_file": "nl2bash_fs_4.json",
+      "query_sha256": "a1fb3c7f4bb8b00c7539d6171cfb6c8182e21ca427ac12ff02809dd4f0e82f83"
+    },
+    {
+      "instance_id": "intercode-bash-fs4-022",
+      "file_system": 4,
+      "task_index": 22,
+      "source_file": "nl2bash_fs_4.json",
+      "query_sha256": "ab2d608e12daec53cb97b7859fbeb499918001402b24a44dafa90dabcee65e30"
+    }
+  ]
+}

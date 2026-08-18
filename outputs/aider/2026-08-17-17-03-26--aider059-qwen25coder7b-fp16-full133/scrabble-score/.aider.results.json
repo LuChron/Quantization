@@ -1,0 +1,26 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/scrabble-score",
+    "testcase": "scrabble-score",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 7.819138288497925,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "61462baf7ef55a432214f6ddba9afecec23bc383",
+            "0dbb7ef94727b5d9579e7135840aa36694b3e762"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/binary-search-tree",
+    "testcase": "binary-search-tree",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 61.824997901916504,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "9f29ef37e03b6386718d1a6f70f26b8a7db5bdc9",
+            "d5b8739472042ab73e8580a2c681cd979f9587d4"
+        ],
+        [
+            "c2218d276824f07f8ba99d2701669f6d580a10ac",
+            "f21473a85e723e3dd6a3132fc75ff919b16d652d"
+        ]
+    ]
+}

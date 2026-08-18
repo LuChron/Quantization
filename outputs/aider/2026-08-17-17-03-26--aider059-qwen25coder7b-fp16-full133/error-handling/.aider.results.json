@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/error-handling",
+    "testcase": "error-handling",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 16.2918221950531,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "bc48c09ece7da7a95e691d4f1e8da96cbd6fd827",
+            "28f93f36d640ea4d68249e1714bd0a9d786f6dc1"
+        ],
+        [
+            "974722e9f1a6e5d2f83c08cddd87e4971a739090",
+            "b3c82b5e02163d33fc447d316d579af6f1c6fdef"
+        ]
+    ]
+}

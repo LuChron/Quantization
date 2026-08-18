@@ -1,0 +1,26 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/roman-numerals",
+    "testcase": "roman-numerals",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 22.776628255844116,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "012e5876a7f7b5ed8e7959201a21bc1b34a4ee7b",
+            "d584dec47310d0da4c870be7127082dffacda64b"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/go-counting",
+    "testcase": "go-counting",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 37.340314865112305,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "5355cc21ed80afccb44f492d0a8b2ac8749d5cd1",
+            "b8328b0ff7bd66c5e1c67b6c16409bf8302841a2"
+        ],
+        [
+            "da897c5d9fe82ee537b962d779ebd0cda210e321",
+            "cba6fbd71d4a1988cae4eb797b5de9a7fbc2a5a4"
+        ]
+    ]
+}

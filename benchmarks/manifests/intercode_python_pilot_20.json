@@ -1,0 +1,128 @@
+{
+  "benchmark": "InterCode-Python",
+  "dataset": "MBPP",
+  "purpose": "pipeline validation pilot; subset of gate_50",
+  "seed": 20260814,
+  "tasks": [
+    {
+      "instance_id": "intercode-python-0013",
+      "task_index": 13,
+      "source_task_id": 14,
+      "query_sha256": "44f60de727404f930ac51bc84b821f085749f183a3be13be1a6194780dc28cbf"
+    },
+    {
+      "instance_id": "intercode-python-0042",
+      "task_index": 42,
+      "source_task_id": 43,
+      "query_sha256": "fd16f6f6c74a4875271a3085a23ca294cc62bfa5a53653749f91e40e7c7dbf5f"
+    },
+    {
+      "instance_id": "intercode-python-0084",
+      "task_index": 84,
+      "source_task_id": 85,
+      "query_sha256": "168725fa02c2ae47069df112fa86af6eed01c3b346a17a51570fd95579433bbf"
+    },
+    {
+      "instance_id": "intercode-python-0201",
+      "task_index": 201,
+      "source_task_id": 202,
+      "query_sha256": "1bf8231a8b7350f5ffc267731a035e874f5d7f0721977948b8f42a6ac57df57f"
+    },
+    {
+      "instance_id": "intercode-python-0258",
+      "task_index": 258,
+      "source_task_id": 259,
+      "query_sha256": "ddef78a56f6431b5f7ee7058d0c9fdd010f11790d72e5878eab1bc062fb4824e"
+    },
+    {
+      "instance_id": "intercode-python-0296",
+      "task_index": 296,
+      "source_task_id": 297,
+      "query_sha256": "c0bf15843d87fa4f50712eec3a9b431d56a153d2aa7a46277dae98a5f6313300"
+    },
+    {
+      "instance_id": "intercode-python-0379",
+      "task_index": 379,
+      "source_task_id": 380,
+      "query_sha256": "3cf2e2bc6b6f2e53479a5b3fd968ac8c7748cbd169817c3660fab5cebe56e262"
+    },
+    {
+      "instance_id": "intercode-python-0387",
+      "task_index": 387,
+      "source_task_id": 388,
+      "query_sha256": "73fc738ffb2161fef20f73f489f3782ef729d2238edcde234b13cd2af3507443"
+    },
+    {
+      "instance_id": "intercode-python-0490",
+      "task_index": 490,
+      "source_task_id": 491,
+      "query_sha256": "922885daed64c446afb58062675dc86e48f6fcf13778b5b14845c12caeb67dda"
+    },
+    {
+      "instance_id": "intercode-python-0511",
+      "task_index": 511,
+      "source_task_id": 512,
+      "query_sha256": "9121dc44c9d7300bf0559f10c8bef1906804545b0ff61004f221858e695feeb1"
+    },
+    {
+      "instance_id": "intercode-python-0603",
+      "task_index": 603,
+      "source_task_id": 604,
+      "query_sha256": "52b4d55bd5f1788ad894355246e07810f28158b16ef89cf41afabcc7ceaac0b7"
+    },
+    {
+      "instance_id": "intercode-python-0641",
+      "task_index": 641,
+      "source_task_id": 642,
+      "query_sha256": "2547088d09a7ea53410130b9df0e64486a69fe73196f221b44452e8cec21dae1"
+    },
+    {
+      "instance_id": "intercode-python-0664",
+      "task_index": 664,
+      "source_task_id": 665,
+      "query_sha256": "bf489a2010106ca6a8ea27295a21007c77ef71e3ccc18bbe4f1e9902c80b3e9e"
+    },
+    {
+      "instance_id": "intercode-python-0766",
+      "task_index": 766,
+      "source_task_id": 767,
+      "query_sha256": "07169678769f78667c6af8b8e8c9d996f25a163d883476af9ef046bfd7461bed"
+    },
+    {
+      "instance_id": "intercode-python-0782",
+      "task_index": 782,
+      "source_task_id": 783,
+      "query_sha256": "502e65604e929a7160b4f84663b78e23212f077ada98fff6a96d538f1fb1566f"
+    },
+    {
+      "instance_id": "intercode-python-0809",
+      "task_index": 809,
+      "source_task_id": 810,
+      "query_sha256": "0aae0aa7645d3732efdf3a0d76c55f873eca7e330922bedeb8d8a69236824061"
+    },
+    {
+      "instance_id": "intercode-python-0839",
+      "task_index": 839,
+      "source_task_id": 840,
+      "query_sha256": "9fca67ccc08dcadfee988d3fab87a45809c6169787c943d4ea10b7fd9499f50f"
+    },
+    {
+      "instance_id": "intercode-python-0876",
+      "task_index": 876,
+      "source_task_id": 877,
+      "query_sha256": "2a1082a4f144e9d2ec98564974fcbb29c0133574450ea2d4644c432ee2049839"
+    },
+    {
+      "instance_id": "intercode-python-0894",
+      "task_index": 894,
+      "source_task_id": 895,
+      "query_sha256": "2d510deb9d057bc48586907eb20ef92141891bbe41719a741f2b14d96acfbc7e"
+    },
+    {
+      "instance_id": "intercode-python-0949",
+      "task_index": 949,
+      "source_task_id": 950,
+      "query_sha256": "ea57ce13f3818546acc86aa3df27a5254682950b108f1bfd2411adf7b065e4a2"
+    }
+  ]
+}

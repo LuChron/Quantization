@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/house",
+    "testcase": "house",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 38.596373558044434,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "9ce95552c7de1b23a218945734b258286d49615c",
+            "2b1a0b19ac2156a678f025afc97755327f85e5cc"
+        ],
+        [
+            "fc98984f71ff05f02433d093aa80d52d6e5c44ec",
+            "b12ae98a854a86e991e518b6ded4ac0ded7f839a"
+        ]
+    ]
+}

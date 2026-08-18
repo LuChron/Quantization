@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/ledger",
+    "testcase": "ledger",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 52.439603328704834,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "8d19f723e129349ad8095adc6a29feed2bb811ce",
+            "2abfdd9181262678e8f88a69082213561cb66fd5"
+        ],
+        [
+            "d3d6a5ff78222ee6be956c471a8ba6d50bd2e269",
+            "dd5c0e68157a8d6e7caa8f751513d06ef13da872"
+        ]
+    ]
+}

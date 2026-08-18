@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/isogram",
+    "testcase": "isogram",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 25.79375672340393,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "0b4e6dce23caf5102ce41dcee4600f7330d35c1d",
+            "3548803354305138be6c01ee98dfbf288e592269"
+        ],
+        [
+            "b2327bde96426b9c6647417bbb9cb4d4be5dcdb0",
+            "5e5600dde8592fa812645f1f46c13693956b4875"
+        ]
+    ]
+}

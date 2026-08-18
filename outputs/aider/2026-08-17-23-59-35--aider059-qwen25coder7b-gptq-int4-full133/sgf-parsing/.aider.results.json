@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/sgf-parsing",
+    "testcase": "sgf-parsing",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 77.43967127799988,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "37d05dfd0b86ec142d5f610926f8280bb3a8b5af",
+            "a47e30b285f2462b0186d352f597ef63fd09cb1a"
+        ],
+        [
+            "14ac46835f257c56bba13322928c9c6a5579683a",
+            "8fc8c5bc8c7f667ec758d8960df992d8ed2a479b"
+        ]
+    ]
+}

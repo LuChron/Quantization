@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-16-33-31--aider059-qwen25coder7b-fp16-gate20-seed42/atbash-cipher",
+    "testcase": "atbash-cipher",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 23.659220695495605,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "30b0f5db8dff585ff2fa08910882eea1672a8fd3",
+            "8439d3de823007bfd12a71b9b739fff219d23600"
+        ],
+        [
+            "af53fbb03ffd0a2b5356c7e0fff5dce0f0ed10c9",
+            "b49d9946f8b572ff4f525fe6ddd244d1699354c9"
+        ]
+    ]
+}

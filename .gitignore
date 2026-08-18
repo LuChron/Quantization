@@ -1,0 +1,28 @@
+# ===== 模型权重（预防性；实际权重在服务器上，本地不落盘）=====
+*.safetensors
+*.gguf
+*.ckpt
+*.onnx
+*.pt
+*.pth
+*.bin
+*.h5
+*.hdf5
+models/
+weights/
+checkpoints/
+
+# ===== Python 虚拟环境 / 缓存 =====
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# ===== 第三方 benchmark 源码（可 re-clone，只跟踪 manifests 任务清单）=====
+benchmarks/*
+!benchmarks/manifests/
+
+# ===== 其他 =====
+.DS_Store

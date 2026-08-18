@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/two-bucket",
+    "testcase": "two-bucket",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 55.22236967086792,
+    "test_timeouts": 2,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "d3f80b2353a542c90cccf92c279e30eb372f5268",
+            "3b6ada8b4ce10b7b8cdcaec796a09d0e5d3c6618"
+        ],
+        [
+            "75d3567fc9a266487ddca224002570354e209eea",
+            "f907143a011473817da1dcac86ee9619f900a747"
+        ]
+    ]
+}

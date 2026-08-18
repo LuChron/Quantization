@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/bank-account",
+    "testcase": "bank-account",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 60.512073040008545,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "3f6900b726ba5fd43dda89800018957d1c413352",
+            "c3e405886743be1b9e33b25ae76adac1105f7f88"
+        ],
+        [
+            "193d8c89c8aaba4d83c0214dcd3dfaede9ca04ab",
+            "fe2e76dd82f1b70c43a865a701049c02fcc326d5"
+        ]
+    ]
+}

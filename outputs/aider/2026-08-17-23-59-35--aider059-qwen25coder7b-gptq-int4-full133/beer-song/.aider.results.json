@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/beer-song",
+    "testcase": "beer-song",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 35.708229064941406,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "24b9ff5463c109f8959f53f69a17f9c226ee9841",
+            "80653c02eee16595724c9cce146d8cbd233fff9f"
+        ],
+        [
+            "39b5c733a820b07ece3301239d4d647c9e896aad",
+            "17e64724c218765ce6134eef983e2dfced0bd7bd"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 33.71099781990051,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "0f8157e50ccac2da4be090563d0ce9ccd1fb35e5",
+            "4f9d9406f9258c46e364b5dbfe235d5aaf7ced49"
+        ],
+        [
+            "2f3577917a0212f5bc9ea486d686ec3bdcc88660",
+            "d5d76fb2419c497571351ce628e27f2a3384c941"
+        ]
+    ]
+}

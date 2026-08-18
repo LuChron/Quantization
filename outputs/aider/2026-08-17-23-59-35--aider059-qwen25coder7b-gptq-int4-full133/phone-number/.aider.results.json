@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 41.35999894142151,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "4eedd80c98da76a12b2114d98d3429767ec7fb7d",
+            "3432a1322ede09858937a8c4ed20e5f9128bbbfd"
+        ],
+        [
+            "ab1d98790376c286ef22b9e63ee4ce2176874410",
+            "3f2a2d2496bf680cb1e8d087ca53ff986af8f645"
+        ]
+    ]
+}

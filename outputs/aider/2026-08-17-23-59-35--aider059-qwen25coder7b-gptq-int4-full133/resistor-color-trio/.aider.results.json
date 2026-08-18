@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/resistor-color-trio",
+    "testcase": "resistor-color-trio",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 46.73959469795227,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "9f95d10b85548c77d1e0ea13f28bbd1ec425c026",
+            "e4db12a67a99ea999368e7f218cba6958b337d49"
+        ],
+        [
+            "b9739de352d099686d9f46d43d260e1ee1b5ee5b",
+            "79c93c1496c8cac1f2234bb8158dff89a31afae7"
+        ]
+    ]
+}

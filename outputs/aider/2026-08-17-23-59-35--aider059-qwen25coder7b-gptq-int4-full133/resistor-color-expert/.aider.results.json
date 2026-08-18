@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/resistor-color-expert",
+    "testcase": "resistor-color-expert",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 53.67253017425537,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "eec520dd8727b3f85d3d7d557d8d98c5a990cf27",
+            "04a28d5a4e96b52cfd258c5afe881c58b8bbfc6e"
+        ],
+        [
+            "f406d5ac97664bd23d673cf2427d09090cf824df",
+            "1c48f4ba587d7f40ab98b7576aa02c1c58fe3298"
+        ]
+    ]
+}

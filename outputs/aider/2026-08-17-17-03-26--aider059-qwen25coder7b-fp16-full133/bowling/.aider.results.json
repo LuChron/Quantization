@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/bowling",
+    "testcase": "bowling",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 25.020240306854248,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "9f7797fa8fecfbb28e915c450d4c943e18bab444",
+            "81b7e003a7d865be5d50835459ceb000cad0d269"
+        ],
+        [
+            "4863750a1a3cd0e1fcb49f87e7a506e42d02c8b7",
+            "d51714fbba98f6d290bb934036612030960009f2"
+        ]
+    ]
+}

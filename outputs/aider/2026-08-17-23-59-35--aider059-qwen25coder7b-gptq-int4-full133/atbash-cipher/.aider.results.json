@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/atbash-cipher",
+    "testcase": "atbash-cipher",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 43.884296894073486,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "1aa8adcf69b83bbc5520036d04f4366f2e6eee6c",
+            "846b76ab3d8ca68163aff454fc4638d5f10482dc"
+        ],
+        [
+            "689a50151af69f0e3e6b88bdfeffda257203bda4",
+            "c875900fdbb12daba519a21fcf11cc8814dbde98"
+        ]
+    ]
+}

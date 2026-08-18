@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/tree-building",
+    "testcase": "tree-building",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 24.4661762714386,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "a5736b760e7e075446a30e77c4d463a408069105",
+            "d9799d7356ef7f45012ee049091151348b86605f"
+        ],
+        [
+            "9e62fcec78256040390233c012d03a4fb4b57787",
+            "f22d57ced6c56616a63d03870a750a7d7a885f6a"
+        ]
+    ]
+}

@@ -1,0 +1,11 @@
+{
+  "base": "/media/zhao/Data1/task/SRTP/量化Agent实验/outputs/gate_qwen_gptq_50_turn3.json",
+  "overrides": [
+    "/media/zhao/Data1/task/SRTP/量化Agent实验/outputs/debug/correction_task523_unclosed_fence.json"
+  ],
+  "replaced_task_ids": [
+    "523"
+  ],
+  "reason": "Task 523 turns 2-3 had an opening Markdown fence without a closing fence after max_new_tokens truncation; parser fixed to extract code through end-of-output and only task 523 was rerun with identical settings.",
+  "task_count": 50
+}

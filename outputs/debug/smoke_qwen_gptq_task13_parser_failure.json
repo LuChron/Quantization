@@ -1,0 +1,28 @@
+{
+  "13": {
+    "task_id": 13,
+    "query": "Write a python function to find the volume of a triangular prism.",
+    "turn_history": {
+      "actions": [
+        "```python\ndef volume_of_triangular_prism(base, height, length):\n    return (base * height * length) / 2\n```",
+        "```python\ndef volume_of_triangular_prism(base, height, length):\n    return (base * height * length) / 2\n```",
+        "```python\ndef volume_of_triangular_prism(base, height, length):\n    return (base * height * length) / 2\n```"
+      ],
+      "observations": [
+        "Error executing action: invalid syntax (<unknown>, line 1)",
+        "Error executing action: invalid syntax (<unknown>, line 1)",
+        "Error executing action: invalid syntax (<unknown>, line 1)"
+      ],
+      "rewards": [
+        0,
+        0,
+        0
+      ]
+    },
+    "summary": {
+      "max_reward": 0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  }
+}

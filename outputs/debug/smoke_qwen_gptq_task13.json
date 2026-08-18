@@ -1,0 +1,28 @@
+{
+  "13": {
+    "task_id": 13,
+    "query": "Write a python function to find the volume of a triangular prism.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef volume_of_triangular_prism(base, height, length):\n    return (base * height * length) / 2\n```"
+      ],
+      "actions": [
+        "def volume_of_triangular_prism(base, height, length):\n    return (base * height * length) / 2"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 3
+    }
+  }
+}

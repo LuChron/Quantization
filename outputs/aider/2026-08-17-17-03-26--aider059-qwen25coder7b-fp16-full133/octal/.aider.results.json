@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/octal",
+    "testcase": "octal",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 10.291383743286133,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "54a60a7543147d8fedd9b9732475be2b0d846dc6",
+            "91ad1b7c7c5926cdc9bd995be075e6fab675d408"
+        ],
+        [
+            "425c4387ad4a37fef1d949c371dacaf687bb5e61",
+            "2e6c3796267459d45fd84b6f06b6a3fc6ac85612"
+        ]
+    ]
+}

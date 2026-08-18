@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/meetup",
+    "testcase": "meetup",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 34.13786268234253,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "0c3ae09f830a67c94b0003cf8f0368a298657bca",
+            "f9a38d8fb2d5c31caee369f2c903eb24d788d8a1"
+        ],
+        [
+            "41e74883f6c81413b107c2b05427ef243e56297e",
+            "d6340522818f04d06326aed38ca4b15c8afe9fca"
+        ]
+    ]
+}

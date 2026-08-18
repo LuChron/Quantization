@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/variable-length-quantity",
+    "testcase": "variable-length-quantity",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 51.09561586380005,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "86453f14a19f99813c358e44aa278e9ba189f4f3",
+            "6723642321a8c5ebfbb093c047416b8675147158"
+        ],
+        [
+            "19e75e85a6108eef997bdd206b47712251e76e82",
+            "3c5c030770da2a7755e1a841617ba88b646ed94e"
+        ]
+    ]
+}

@@ -1,0 +1,16 @@
+{
+  "model_path": "/media/zhao/Data1/task/SRTP/\u8bba\u6587\u590d\u73b0/Quantize_with_Confidence_Code_Generation/models/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+  "data_path": "/media/zhao/Data1/task/SRTP/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/intercode/data/python/mbpp/ic_mbpp.json",
+  "manifest": null,
+  "selected_indices": [
+    13
+  ],
+  "completed_tasks": 1,
+  "max_turns": 1,
+  "max_new_tokens": 384,
+  "do_sample": false,
+  "repetition_penalty": 1.1,
+  "seed": 20260814,
+  "elapsed_seconds": 27.447813003000192,
+  "peak_cuda_memory_bytes": 5841018368
+}

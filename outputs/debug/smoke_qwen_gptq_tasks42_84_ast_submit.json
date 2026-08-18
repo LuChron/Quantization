@@ -1,0 +1,60 @@
+{
+  "42": {
+    "task_id": 42,
+    "query": "Write a function to find sequences of lowercase letters joined with an underscore using regex.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\nimport re\n\ndef find_sequences(text):\n    pattern = r'[a-z]+_[a-z]+'\n    matches = re.findall(pattern, text)\n    return matches\n```"
+      ],
+      "actions": [
+        "import re\n\ndef find_sequences(text):\n    pattern = r'[a-z]+_[a-z]+'\n    matches = re.findall(pattern, text)\n    return matches"
+      ],
+      "submitted_functions": [
+        "find_sequences"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 1,
+      "turns_max": 1
+    }
+  },
+  "84": {
+    "task_id": 84,
+    "query": "Write a function to find the surface area of a sphere.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\nimport math\n\ndef surface_area_of_sphere(radius):\n    return 4 * math.pi * radius ** 2\n```"
+      ],
+      "actions": [
+        "import math\n\ndef surface_area_of_sphere(radius):\n    return 4 * math.pi * radius ** 2"
+      ],
+      "submitted_functions": [
+        "surface_area_of_sphere"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 1
+    }
+  }
+}

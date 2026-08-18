@@ -1,0 +1,19 @@
+{
+  "source": "outputs/pilot_qwen_gptq_20_turn3.json",
+  "task_count": 20,
+  "turn0_solved": 7,
+  "turn0_pass_at_1": 0.35,
+  "final_solved": 8,
+  "final_success_rate": 0.4,
+  "recovered_after_feedback": 1,
+  "recovery_rate_among_initial_failures": 0.07692307692307693,
+  "partial_credit_tasks": 1,
+  "average_turns": 2.25,
+  "total_model_outputs": 45,
+  "format_repairs": 45,
+  "format_repair_rate": 1.0,
+  "submitted_functions": 45,
+  "execution_errors": 0,
+  "input_tokens": null,
+  "output_tokens": null
+}

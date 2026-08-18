@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-16-44-19--aider059-qwen25coder7b-gptq-int4-gate20-seed42/wordy",
+    "testcase": "wordy",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 71.37909150123596,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "b11005f2ed0fbf10ebafac1d86de054ec1146a73",
+            "cd3684c90f0be91515b257500feb6e8d68aa2519"
+        ],
+        [
+            "0122f4e973df05b7f2be80537dbac9b8d9d6d2db",
+            "c284fc63aaa540494dcdfcd795c0a0f374ac804f"
+        ]
+    ]
+}

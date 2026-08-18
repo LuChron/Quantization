@@ -1,0 +1,224 @@
+{
+  "date": "2026-08-16 19:45",
+  "eval": {
+    "BigCodeBench/0": [
+      {
+        "task_id": "BigCodeBench/0",
+        "solution": "import itertools\nfrom random import shuffle\ndef task_func(numbers=list(range(1, 3))):\n\n    pass\nimport itertools\nfrom random import shuffle\ndef task_func(numbers=list(range(1, 3))):\n    # Generate all permutations of the input list\n    perms = list(itertools.permutations(numbers))\n    \n    # Initialize variables to store the sum of absolute differences and the count of permutations\n    total_sum = 0\n    num_perms = len(perms)\n    \n    # Iterate over each permutation\n    for perm in perms:\n        # Calculate the sum of absolute differences between consecutive numbers\n        diff_sum = sum(abs(perm[i] - perm[i+1]) for i in range(len(perm)-1))\n        \n        # Add the difference sum to the total sum\n        total_sum += diff_sum\n    \n    # Calculate the average of the sums of absolute differences\n    avg_diff_sum = total_sum / num_perms\n    \n    return avg_diff_sum",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/1": [
+      {
+        "task_id": "BigCodeBench/1",
+        "solution": "import collections\nimport random\nimport string\ndef task_func(length=100):\n\n    pass\nimport collections\nimport random\nimport string\ndef task_func(length=100):\n    if length < 0:\n        raise ValueError(\"Length must be non-negative\")\n    \n    # Generate a random string of the specified length\n    random_string = ''.join(random.choice(string.ascii_letters) for _ in range(length))\n    \n    # Count the occurrence of each character in the string\n    char_count = collections.Counter(random_string)\n    \n    return char_count",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/2": [
+      {
+        "task_id": "BigCodeBench/2",
+        "solution": "import random\nimport statistics\ndef task_func(LETTERS):\n\n    pass\nimport random\nimport statistics\ndef task_func(LETTERS):\n    # Generate a dictionary with random letters as keys and lists of random integers as values\n    random_dict = {letter: [random.randint(1, 10) for _ in range(random.randint(1, 5))] for letter in LETTERS}\n    \n    # Calculate the mean of each list in the dictionary\n    means = {key: statistics.mean(value) for key, value in random_dict.items()}\n    \n    # Sort the dictionary by the mean values in descending order\n    sorted_dict = dict(sorted(means.items(), key=lambda item: item[1], reverse=True))\n    \n    return sorted_dict",
+        "status": "fail",
+        "details": {
+          "test_case_3": "Traceback (most recent call last):\n  File \"__test__.py\", line 37, in test_case_3\nAssertionError: False is not true : All values of the dictionary should be lists of integers.\n",
+          "test_case_4": "Traceback (most recent call last):\n  File \"__test__.py\", line 41, in test_case_4\n  File \"/root/miniconda3/lib/python3.12/statistics.py\", line 484, in mean\n    T, total, n = _sum(data)\n                  ^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/statistics.py\", line 191, in _sum\n    for typ, values in groupby(data, type):\n                       ^^^^^^^^^^^^^^^^^^^\nTypeError: 'int' object is not iterable\n"
+        }
+      }
+    ],
+    "BigCodeBench/3": [
+      {
+        "task_id": "BigCodeBench/3",
+        "solution": "import random\nimport numpy as np\ndef task_func(LETTERS):\n\n    pass\nimport random\nimport numpy as np\ndef task_func(LETTERS):\n    result = {}\n    for letter in LETTERS:\n        # Generate a list of random integers between 0 and 100, with length between 1 and 10\n        random_list = [random.randint(0, 100) for _ in range(random.randint(1, 10))]\n        # Calculate the mean of the list\n        mean_value = np.mean(random_list)\n        # Store the mean in the result dictionary\n        result[letter] = mean_value\n    return result",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/4": [
+      {
+        "task_id": "BigCodeBench/4",
+        "solution": "from collections import Counter\nimport itertools\ndef task_func(d):\n\n    pass\nfrom collections import Counter\nimport itertools\ndef task_func(d):\n    # Flatten the list of lists into a single list\n    flat_list = [item for sublist in d.values() for item in sublist]\n    \n    # Use Counter to count occurrences of each element\n    counts = Counter(flat_list)\n    \n    return counts",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/5": [
+      {
+        "task_id": "BigCodeBench/5",
+        "solution": "import random\nimport math\ndef task_func(LETTERS=[chr(i) for i in range(97, 123)]):\n\n    pass\nimport random\nimport math\ndef task_func(LETTERS=[chr(i) for i in range(97, 123)]):\n    result = {}\n    for letter in LETTERS:\n        # Generate a list of random integers within the range 0 to 100\n        random_integers = [random.randint(0, 100) for _ in range(random.randint(1, 10))]\n        \n        # Calculate the population standard deviation\n        mean = sum(random_integers) / len(random_integers)\n        variance = sum((x - mean) ** 2 for x in random_integers) / len(random_integers)\n        std_deviation = math.sqrt(variance)\n        \n        # Store the result in the dictionary\n        result[letter] = std_deviation\n    \n    return result",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/6": [
+      {
+        "task_id": "BigCodeBench/6",
+        "solution": "import os\nimport re\ndef task_func(pattern, log_dir='/var/log/'):\n\n    pass\nimport os\nimport re\ndef task_func(pattern, log_dir='/var/log/'):\n    # Check if the directory exists\n    if not os.path.exists(log_dir):\n        return None\n    \n    # List all files in the directory\n    files = os.listdir(log_dir)\n    \n    # Filter files based on the regex pattern\n    filtered_files = [file for file in files if re.match(pattern, file)]\n    \n    # Sort files by modification time in descending order\n    sorted_files = sorted(filtered_files, key=os.path.getmtime, reverse=True)\n    \n    # Return the path to the most recent log file\n    if sorted_files:\n        return os.path.join(log_dir, sorted_files[0])\n    else:\n        return None",
+        "status": "fail",
+        "details": {
+          "test_case_2": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 48, in test_case_2\nAssertionError: None != '/mock_dir/access.log.1'\n",
+          "test_case_3": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 57, in test_case_3\nAssertionError: None != '/mock_dir/access.log.123'\n"
+        }
+      }
+    ],
+    "BigCodeBench/7": [
+      {
+        "task_id": "BigCodeBench/7",
+        "solution": "import csv\nimport collections\nimport operator\ndef task_func(csv_file_path):\n\n    pass\nimport csv\nimport collections\nimport operator\ndef task_func(csv_file_path):\n    # Initialize a dictionary to store the total sales for each product\n    sales_data = collections.defaultdict(int)\n    \n    # Open the CSV file and read its contents\n    with open(csv_file_path, mode='r', newline='') as file:\n        reader = csv.DictReader(file)\n        \n        # Iterate over each row in the CSV file\n        for row in reader:\n            # Extract the product name and quantity from the row\n            product_name = row['product']\n            quantity_sold = int(row['quantity'])\n            \n            # Add the quantity sold to the total sales for that product\n            sales_data[product_name] += quantity_sold\n    \n    # Find the product with the highest total sales\n    top_selling_product = max(sales_data.items(), key=operator.itemgetter(1))[0]\n    \n    return top_selling_product",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/8": [
+      {
+        "task_id": "BigCodeBench/8",
+        "solution": "from collections import Counter\nimport itertools\nfrom random import randint\ndef task_func(T1, RANGE=100):\n\n    pass\nfrom collections import Counter\nimport itertools\nfrom random import randint\ndef task_func(T1, RANGE=100):\n    # Convert elements in T1 to integers\n    T1 = [int(x) for x in T1]\n    \n    # Calculate the number of integers to generate\n    num_integers = sum(T1)\n    \n    # Generate random integers within the specified range\n    random_integers = [randint(0, RANGE) for _ in range(num_integers)]\n    \n    # Count the occurrences of each number in the generated list\n    counter = Counter(random_integers)\n    \n    return counter",
+        "status": "fail",
+        "details": {
+          "test_case_1": "Traceback (most recent call last):\n  File \"__test__.py\", line 30, in test_case_1\n  File \"__test__.py\", line 12, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_2": "Traceback (most recent call last):\n  File \"__test__.py\", line 36, in test_case_2\n  File \"__test__.py\", line 12, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_3": "Traceback (most recent call last):\n  File \"__test__.py\", line 43, in test_case_3\n  File \"__test__.py\", line 12, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_4": "Traceback (most recent call last):\n  File \"__test__.py\", line 49, in test_case_4\n  File \"__test__.py\", line 12, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_5": "Traceback (most recent call last):\n  File \"__test__.py\", line 55, in test_case_5\n  File \"__test__.py\", line 12, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_range_limit": "Traceback (most recent call last):\n  File \"__test__.py\", line 68, in test_range_limit\n  File \"__test__.py\", line 12, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n"
+        }
+      }
+    ],
+    "BigCodeBench/9": [
+      {
+        "task_id": "BigCodeBench/9",
+        "solution": "import pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\ndef task_func(list_of_pairs):\n\n    pass\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\ndef task_func(list_of_pairs):\n    # Create a DataFrame from the list of pairs\n    df = pd.DataFrame(list_of_pairs, columns=['Category', 'Value'])\n    \n    # Set the title of the bar plot\n    plt.title('Category vs Value')\n    \n    # Plot the bar chart\n    ax = df.plot(kind='bar', x='Category', y='Value')\n    \n    return df, ax",
+        "status": "fail",
+        "details": {
+          "test_case_1": "Traceback (most recent call last):\n  File \"__test__.py\", line 58, in test_case_1\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n",
+          "test_case_2": "Traceback (most recent call last):\n  File \"__test__.py\", line 81, in test_case_2\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n",
+          "test_case_3": "Traceback (most recent call last):\n  File \"__test__.py\", line 99, in test_case_3\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n",
+          "test_case_4": "Traceback (most recent call last):\n  File \"__test__.py\", line 116, in test_case_4\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n",
+          "test_case_5": "Traceback (most recent call last):\n  File \"__test__.py\", line 133, in test_case_5\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n",
+          "test_case_6": "Traceback (most recent call last):\n  File \"__test__.py\", line 169, in test_case_6\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n",
+          "test_case_7": "Traceback (most recent call last):\n  File \"__test__.py\", line 206, in test_case_7\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n",
+          "test_case_8": "Traceback (most recent call last):\n  File \"__test__.py\", line 243, in test_case_8\nAssertionError: '' != 'Category vs Value'\n+ Category vs Value\n\n"
+        }
+      }
+    ],
+    "BigCodeBench/10": [
+      {
+        "task_id": "BigCodeBench/10",
+        "solution": "import numpy as np\nimport itertools\nimport random\nimport statistics\ndef task_func(T1, RANGE=100):\n\n    pass\nimport numpy as np\nimport itertools\nimport random\nimport statistics\ndef task_func(T1, RANGE=100):\n    # Convert elements in 'T1' to integers\n    T1 = [int(x) for x in T1]\n    \n    # Create a list of random integers\n    random_list = [random.randint(0, RANGE) for _ in range(sum(T1))]\n    \n    # Check if T1 is empty\n    if not T1:\n        raise statistics.StatisticsError(\"T1 is empty\")\n    \n    # Calculate mean, median, and mode\n    mean = statistics.mean(random_list)\n    median = statistics.median(random_list)\n    mode = statistics.mode(random_list)\n    \n    return (mean, median, mode)\nT1 = ['2', '3', '4']",
+        "status": "fail",
+        "details": {
+          "test_case_1": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 39, in test_case_1\n  File \"__test__.py\", line 14, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_2": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 49, in test_case_2\n  File \"__test__.py\", line 14, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_3": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 57, in test_case_3\n  File \"__test__.py\", line 14, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_4": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 65, in test_case_4\n  File \"__test__.py\", line 14, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n",
+          "test_case_5": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 73, in test_case_5\n  File \"__test__.py\", line 14, in task_func\nTypeError: int() argument must be a string, a bytes-like object or a real number, not 'tuple'\n"
+        }
+      }
+    ],
+    "BigCodeBench/11": [
+      {
+        "task_id": "BigCodeBench/11",
+        "solution": "import numpy as np\nimport itertools\nimport random\ndef task_func(T1, max_value=100):\n\n    pass\nimport numpy as np\nimport itertools\nimport random\ndef task_func(T1, max_value=100):\n    # Convert each string representation in T1 to an integer\n    int_list = [int(item[0]) for item in T1]\n    \n    # Create a list of random integers with the same length as the sum of integers in T1\n    random_integers = [random.randint(0, max_value) for _ in range(sum(int_list))]\n    \n    # Calculate the 25th, 50th, and 75th percentiles of the list\n    percentile_25 = np.percentile(random_integers, 25)\n    percentile_50 = np.percentile(random_integers, 50)\n    percentile_75 = np.percentile(random_integers, 75)\n    \n    return (percentile_25, percentile_50, percentile_75)\nT1 = ((\"1\", \"2\"), (\"3\", \"4\"))",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/12": [
+      {
+        "task_id": "BigCodeBench/12",
+        "solution": "import subprocess\nimport os\nimport json\nfrom datetime import datetime\ndef task_func(script_name='backup.sh', log_file='/home/user/backup_log.json'):\n\n    pass\nimport subprocess\nimport os\nimport json\nfrom datetime import datetime\ndef task_func(script_name='backup.sh', log_file='/home/user/backup_log.json'):\n    # Check if the script file exists\n    if not os.path.exists(script_name):\n        raise FileNotFoundError(f\"Script '{script_name}' does not exist.\")\n    \n    # Get the current time as a string\n    start_time = datetime.now().strftime('%Y-%m-%d %H:%M:%S')\n    \n    try:\n        # Execute the script using subprocess\n        result = subprocess.run(['bash', script_name], capture_output=True, text=True)\n        \n        # Get the end time as a string\n        end_time = datetime.now().strftime('%Y-%m-%d %H:%M:%S')\n        \n        # Create a dictionary with the results\n        log_data = {\n            'start_time': start_time,\n            'end_time': end_time,\n            'exit_status': result.returncode\n        }\n        \n        # Write the log data to the specified file\n        with open(log_file, 'w') as f:\n            json.dump(log_data, f, indent=4)\n        \n        return log_data\n    \n    except Exception as e:\n        # Log the error and raise a RuntimeError\n        log_data = {\n            'start_time': start_time,\n            'end_time': None,\n            'exit_status': -1  # Error code\n        }\n        with open(log_file, 'w') as f:\n            json.dump(log_data, f, indent=4)\n        raise RuntimeError(f\"Error executing script: {e}\")",
+        "status": "fail",
+        "details": {
+          "test_custom_values_successful_script": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 81, in test_custom_values_successful_script\n  File \"__test__.py\", line 15, in task_func\nFileNotFoundError: Script 'custom_backup.sh' does not exist.\n",
+          "test_default_values_successful_script": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 59, in test_default_values_successful_script\n  File \"__test__.py\", line 15, in task_func\nFileNotFoundError: Script 'backup.sh' does not exist.\n",
+          "test_log_data_format": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 90, in test_log_data_format\n  File \"__test__.py\", line 15, in task_func\nFileNotFoundError: Script 'backup.sh' does not exist.\n",
+          "test_non_zero_exit_status": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 98, in test_non_zero_exit_status\n  File \"__test__.py\", line 15, in task_func\nFileNotFoundError: Script 'backup.sh' does not exist.\n",
+          "test_script_execution_failure": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 73, in test_script_execution_failure\n  File \"__test__.py\", line 15, in task_func\nFileNotFoundError: Script 'backup.sh' does not exist.\n"
+        }
+      }
+    ],
+    "BigCodeBench/13": [
+      {
+        "task_id": "BigCodeBench/13",
+        "solution": "import subprocess\nimport ftplib\nimport os\ndef task_func(ftp_server='ftp.dlptest.com', ftp_user='dlpuser', ftp_password='rNrKYTX9g7z3RgJRmxWuGHbeu', ftp_dir='/ftp/test'):\n\n    pass\nimport subprocess\nimport ftplib\nimport os\ndef task_func(ftp_server='ftp.dlptest.com', ftp_user='dlpuser', ftp_password='rNrKYTX9g7z3RgJRmxWuGHbeu', ftp_dir='/ftp/test'):\n    try:\n        # Connect to the FTP server\n        ftp = ftplib.FTP(ftp_server)\n        ftp.login(user=ftp_user, passwd=ftp_password)\n        \n        # Change to the specified directory\n        ftp.cwd(ftp_dir)\n        \n        # Get the list of files in the directory\n        file_list = ftp.nlst()\n        \n        # Download each file using wget\n        successful_downloads = []\n        failed_downloads = []\n        for filename in file_list:\n            try:\n                subprocess.run(['wget', '-O', filename, f'ftp://{ftp_server}/{filename}'], check=True)\n                successful_downloads.append(filename)\n            except subprocess.CalledProcessError as e:\n                failed_downloads.append((filename, str(e)))\n        \n        # Close the FTP connection\n        ftp.quit()\n        \n        return successful_downloads, failed_downloads\n    \n    except ftplib.error_perm as e:\n        print(f\"Failed to connect to FTP server {ftp_server}: {str(e)}\")\n        return [], []\n    \n    except ftplib.error_login as e:\n        print(f\"Failed to log into FTP server {ftp_server} with user {ftp_user}: {str(e)}\")\n        return [], []\n    \n    except ftplib.error_reply as e:\n        print(f\"Failed to change to directory {ftp_dir} on server {ftp_server}: {str(e)}\")\n        return [], []",
+        "status": "fail",
+        "details": {
+          "test_case_1": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 70, in test_case_1\nAssertionError: 'file1.txt' not found in ([], [('file1.txt', \"Command '['wget', '-O', 'file1.txt', 'ftp://ftp.dlptest.com/file1.txt']' returned non-zero exit status 6.\"), ('file2.jpg', \"Command '['wget', '-O', 'file2.jpg', 'ftp://ftp.dlptest.com/file2.jpg']' returned non-zero exit status 6.\")])\n",
+          "test_case_2": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 79, in test_case_2\nAssertionError: \"module 'ftplib' has no attribute 'error_login'\" != 'Failed to connect to FTP server invalid_[35 chars]rver'\n- module 'ftplib' has no attribute 'error_login'\n+ Failed to connect to FTP server invalid_server: Failed to connect to FTP server\n\n",
+          "test_case_3": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 87, in test_case_3\nAssertionError: \"module 'ftplib' has no attribute 'error_login'\" != 'Failed to log into FTP server ftp.dlptes[41 chars]ogin'\n- module 'ftplib' has no attribute 'error_login'\n+ Failed to log into FTP server ftp.dlptest.com with user invalid_user: Failed to login\n\n",
+          "test_case_4": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 95, in test_case_4\nAssertionError: \"module 'ftplib' has no attribute 'error_login'\" != 'Failed to log into FTP server ftp.dlptes[36 chars]ogin'\n- module 'ftplib' has no attribute 'error_login'\n+ Failed to log into FTP server ftp.dlptest.com with user dlpuser: Failed to login\n\n",
+          "test_case_5": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 103, in test_case_5\nAssertionError: \"module 'ftplib' has no attribute 'error_login'\" != 'Failed to change to directory /invalid_d[58 chars]tory'\n- module 'ftplib' has no attribute 'error_login'\n+ Failed to change to directory /invalid_directory on server ftp.dlptest.com: Failed to change directory\n\n"
+        }
+      }
+    ],
+    "BigCodeBench/14": [
+      {
+        "task_id": "BigCodeBench/14",
+        "solution": "import configparser\nimport os\nimport shutil\ndef task_func(config_file_path, archieve_dir ='/home/user/archive'):\n\n    pass\nimport configparser\nimport os\nimport shutil\ndef task_func(config_file_path, archieve_dir='/home/user/archive'):\n    # Read the configuration file\n    config = configparser.ConfigParser()\n    try:\n        config.read(config_file_path)\n    except FileNotFoundError:\n        raise FileNotFoundError(f\"Config file {config_file_path} not found.\")\n    \n    # Get the project directory from the configuration\n    project_dir = config.get('Project', 'directory')\n    if not os.path.exists(project_dir):\n        raise FileNotFoundError(f\"Project directory {project_dir} does not exist.\")\n    \n    # Create the archive directory if it doesn't exist\n    if not os.path.exists(archieve_dir):\n        os.makedirs(archieve_dir)\n    \n    # Construct the ZIP file path\n    zip_file_path = os.path.join(archieve_dir, os.path.basename(project_dir))\n    \n    # Archive the project directory into a ZIP file\n    try:\n        shutil.make_archive(zip_file_path, 'zip', project_dir)\n        return True\n    except Exception as e:\n        raise Exception(f\"Failed to create ZIP archive: {e}\")",
+        "status": "pass",
+        "details": {}
+      }
+    ],
+    "BigCodeBench/15": [
+      {
+        "task_id": "BigCodeBench/15",
+        "solution": "import subprocess\nimport csv\nimport os\ndef task_func(commands_file_path, output_dir_path):\n\n    pass\nimport subprocess\nimport csv\nimport os\ndef task_func(commands_file_path, output_dir_path):\n    if not os.path.exists(commands_file_path):\n        raise FileNotFoundError(\"commands_file_path does not exist.\")\n    \n    with open(commands_file_path, mode='r') as file:\n        reader = csv.reader(file)\n        next(reader)  # Skip header row\n        \n        for i, row in enumerate(reader):\n            command = row[0]\n            try:\n                process = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)\n                output, error = process.communicate()\n                \n                if error:\n                    with open(f\"{output_dir_path}/command_{i}_error.txt\", \"a\") as f:\n                        f.write(f\"Error: {error}\\nExit Code: {process.returncode}\\n\")\n                else:\n                    with open(f\"{output_dir_path}/command_{i}_output.txt\", \"w\") as f:\n                        f.write(output)\n            except Exception as e:\n                with open(f\"{output_dir_path}/command_{i}_error.txt\", \"a\") as f:\n                    f.write(f\"An error occurred: {str(e)}\\n\")\ncommands_file_path = 'commands.csv'\noutput_dir_path = 'output'",
+        "status": "fail",
+        "details": {
+          "test_command_failure_with_specific_exit_code": "Traceback (most recent call last):\n  File \"__test__.py\", line 105, in test_command_failure_with_specific_exit_code\nTypeError: object of type 'NoneType' has no len()\n",
+          "test_empty_csv_file": "Traceback (most recent call last):\n  File \"__test__.py\", line 81, in test_empty_csv_file\n  File \"__test__.py\", line 16, in task_func\nStopIteration\n",
+          "test_invalid_command": "Traceback (most recent call last):\n  File \"__test__.py\", line 71, in test_invalid_command\nTypeError: object of type 'NoneType' has no len()\n",
+          "test_mixed_commands": "Traceback (most recent call last):\n  File \"__test__.py\", line 91, in test_mixed_commands\nTypeError: object of type 'NoneType' has no len()\n",
+          "test_successful_command_execution": "Traceback (most recent call last):\n  File \"__test__.py\", line 56, in test_successful_command_execution\nTypeError: object of type 'NoneType' has no len()\n"
+        }
+      }
+    ],
+    "BigCodeBench/16": [
+      {
+        "task_id": "BigCodeBench/16",
+        "solution": "import os\nimport glob\nimport subprocess\ndef task_func(directory, backup_dir='/path/to/backup'):\n\n    pass\nimport os\nimport glob\nimport subprocess\ndef task_func(directory, backup_dir='/path/to/backup'):\n    # Check if the specified directory exists\n    if not os.path.exists(directory):\n        raise FileNotFoundError(f\"Directory '{directory}' does not exist.\")\n    \n    # Find all .log files in the specified directory\n    log_files = glob.glob(os.path.join(directory, '*.log'))\n    \n    # Check if any .log files were found\n    if not log_files:\n        return \"No logs found to backup.\"\n    \n    # Create the backup directory if it doesn't exist\n    if not os.path.exists(backup_dir):\n        os.makedirs(backup_dir)\n    \n    # Construct the full path for the backup file\n    backup_file_path = os.path.join(backup_dir, 'logs_backup.tar.gz')\n    \n    # Use tar command to create a compressed archive of the log files\n    subprocess.run(['tar', '-czvf', backup_file_path] + log_files, check=True)\n    \n    # Delete the original log files\n    for log_file in log_files:\n        os.remove(log_file)\n    \n    return f\"Logs backed up successfully to {backup_file_path}\"",
+        "status": "fail",
+        "details": {
+          "test_backup_creation_and_log_file_deletion": "Traceback (most recent call last):\n  File \"__test__.py\", line 60, in test_backup_creation_and_log_file_deletion\nAssertionError: False is not true\n"
+        }
+      }
+    ],
+    "BigCodeBench/17": [
+      {
+        "task_id": "BigCodeBench/17",
+        "solution": "import subprocess\nimport psutil\nimport time\ndef task_func(process_name: str) -> str:\n\n    pass\nimport subprocess\nimport psutil\nimport time\ndef task_func(process_name: str) -> str:\n    try:\n        # Check if the process is running\n        for proc in psutil.process_iter(['pid', 'name']):\n            if proc.info['name'] == process_name:\n                return f\"Process found. Restarting {process_name}.\"\n        \n        # Process not found, start it\n        subprocess.Popen([process_name])\n        return f\"Process not found. Starting {process_name}.\"\n    \n    except Exception as e:\n        return f\"An error occurred: {e}\"",
+        "status": "fail",
+        "details": {
+          "test_process_found_restarts_process": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 42, in test_process_found_restarts_process\nAssertionError: 'Process not found. Starting notepad.' != 'Process found. Restarting notepad.'\n- Process not found. Starting notepad.\n?         ----       ^\n+ Process found. Restarting notepad.\n?                ^^^\n\n",
+          "test_process_not_found_starts_process": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 33, in test_process_not_found_starts_process\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 956, in assert_called_once_with\n    return self.assert_called_with(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 944, in assert_called_with\n    raise AssertionError(_error_message()) from cause\nAssertionError: expected call not found.\nExpected: Popen('random_non_existent_process')\n  Actual: Popen(['random_non_existent_process'])\n",
+          "test_process_terminates_and_restarts_multiple_instances": "Traceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/unittest/mock.py\", line 1390, in patched\n    return func(*newargs, **newkeywargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"__test__.py\", line 56, in test_process_terminates_and_restarts_multiple_instances\nAssertionError: 'Process not found. Starting multi_instance.' != 'Process found. Restarting multi_instance.'\n- Process not found. Starting multi_instance.\n?         ----       ^\n+ Process found. Restarting multi_instance.\n?                ^^^\n\n"
+        }
+      }
+    ],
+    "BigCodeBench/18": [
+      {
+        "task_id": "BigCodeBench/18",
+        "solution": "import subprocess\nimport csv\nimport glob\nimport random\nimport os\ndef task_func(file):\n\n    pass\nimport subprocess\nimport csv\nimport glob\nimport random\nimport os\ndef task_func(file):\n    # Check if the file exists and is a CSV file\n    if not os.path.isfile(file) or not file.endswith('.csv'):\n        return []\n\n    # Split the CSV file into smaller files\n    split_command = f'split -l 100 {file} split_'\n    subprocess.run(split_command, check=True)\n\n    # Shuffle the lines in each of the resulting files\n    split_files = glob.glob('split_*')\n    for file in split_files:\n        with open(file, 'r') as infile, open(f'shuffled_{file}', 'w', newline='') as outfile:\n            reader = csv.reader(infile)\n            shuffled_lines = [random.choice(reader) for _ in range(len(reader))]\n            writer = csv.writer(outfile)\n            writer.writerows(shuffled_lines)\n\n    # Return the paths to the split files\n    return [f'shuffled_{file}' for file in split_files]",
+        "status": "fail",
+        "details": {
+          "test_large_csv": "Traceback (most recent call last):\n  File \"__test__.py\", line 87, in test_large_csv\n  File \"__test__.py\", line 21, in task_func\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 59, in _run_patch\n    return original_run(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 177, in safe_subprocess_run\n    return original_subprocess_run(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 49, in _popen_patch\n    return original_popen(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 183, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'split -l 100 /tmp/tmphlkg3v04/large.csv split_'\n",
+          "test_medium_csv": "Traceback (most recent call last):\n  File \"__test__.py\", line 80, in test_medium_csv\n  File \"__test__.py\", line 21, in task_func\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 59, in _run_patch\n    return original_run(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 177, in safe_subprocess_run\n    return original_subprocess_run(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 49, in _popen_patch\n    return original_popen(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 183, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'split -l 100 /tmp/tmpr11hhrhb/medium.csv split_'\n",
+          "test_small_csv": "Traceback (most recent call last):\n  File \"__test__.py\", line 73, in test_small_csv\n  File \"__test__.py\", line 21, in task_func\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 59, in _run_patch\n    return original_run(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 177, in safe_subprocess_run\n    return original_subprocess_run(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 49, in _popen_patch\n    return original_popen(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/\u91cf\u5316Agent\u5b9e\u9a8c/benchmarks/convcodeworld/convcodeworld/bigcodebench/bigcodebench/eval/utils.py\", line 183, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/root/miniconda3/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'split -l 100 /tmp/tmpuwuwmac9/small.csv split_'\n"
+        }
+      }
+    ],
+    "BigCodeBench/19": [
+      {
+        "task_id": "BigCodeBench/19",
+        "solution": "import os\nimport glob\nimport zipfile\ndef task_func(directory):\n\n    pass\nimport os\nimport glob\nimport zipfile\ndef task_func(directory):\n    # Check if the directory exists\n    if not os.path.exists(directory):\n        raise FileNotFoundError(f\"Directory '{directory}' does not exist\")\n    \n    # List all files in the directory\n    files = glob.glob(os.path.join(directory, '*'))\n    \n    # If there are no files, return None\n    if not files:\n        return None\n    \n    # Create a new zip file\n    zip_path = os.path.join(directory, 'files.zip')\n    with zipfile.ZipFile(zip_path, 'w') as zipf:\n        for file in files:\n            zipf.write(file)\n    \n    return zip_path",
+        "status": "fail",
+        "details": {
+          "test_exclusion_of_subdirectories": "Traceback (most recent call last):\n  File \"__test__.py\", line 82, in test_exclusion_of_subdirectories\nAssertionError: 2 != 1\n",
+          "test_file_integrity_in_zip": "Traceback (most recent call last):\n  File \"__test__.py\", line 91, in test_file_integrity_in_zip\n  File \"/root/miniconda3/lib/python3.12/zipfile/__init__.py\", line 1604, in open\n    zinfo = self.getinfo(name)\n            ^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/zipfile/__init__.py\", line 1532, in getinfo\n    raise KeyError(\nKeyError: \"There is no item named 'testfile.txt' in the archive\"\n"
+        }
+      }
+    ]
+  }
+}

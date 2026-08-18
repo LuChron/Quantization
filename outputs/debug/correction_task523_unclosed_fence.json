@@ -1,0 +1,54 @@
+{
+  "523": {
+    "task_id": 523,
+    "query": "Write a function to find the sum of maximum increasing subsequence of the given array.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef max_increasing_subseq_sum(arr):\n    n = len(arr)\n    if n == 0:\n        return 0\n    \n    # Initialize dp array where dp[i] represents the maximum sum of increasing subsequence ending at index i\n    dp = arr[:]\n    \n    # Fill dp array\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j]:\n                dp[i] = max(dp[i], dp[j] + arr[i])\n    \n    # The result is the maximum value in dp array\n    return max(dp)\n\n# Test the function\nprint(max_increasing_subseq_sum([10, 20, 9, 30, 50]))  # Output: 60 (10, 20, 30, 50)\nprint(max_increasing_subseq_sum([3, 4, 5, 10, 15]))  # Output: 42 (3, 4, 5, 10, 15)\n```",
+        "```python\ndef max_increasing_subseq_sum(arr):\n    n = len(arr)\n    if n == 0:\n        return 0\n    \n    # Initialize dp array where dp[i] represents the maximum sum of increasing subsequence ending at index i\n    dp = arr[:]\n    \n    # Fill dp array\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j]:\n                dp[i] = max(dp[i], dp[j] + arr[i])\n    \n    # The result is the maximum value in dp array\n    return max(dp)\n\n# Test the function with additional test cases\nprint(max_increasing_subseq_sum([10, 20, 9, 30, 50]))  # Expected output: 60 (10, 20, 30, 50)\nprint(max_increasing_subseq_sum([3, 4, 5, 10, 15]))  # Expected output: 42 (3, 4, 5, 10, 15)\nprint(max_increasing_subseq_sum([1, 2, 3, 4, 5]))     # Expected output: 15 (1, 2, 3, 4, 5)\nprint(max_increasing_subseq_sum([5, 4, 3, 2, 1]))     # Expected output: 5 (5)\nprint(max_increasing_subseq_sum([10, 22, 9, 33, 21, 50, 41, 60, 80]))  # Expected output: 174 (10, 22, 33, 50, 60, 80)",
+        "```python\ndef max_increasing_subseq_sum(arr):\n    n = len(arr)\n    if n == 0:\n        return 0\n    \n    # Initialize dp array where dp[i] represents the maximum sum of increasing subsequence ending at index i\n    dp = arr[:]\n    \n    # Fill dp array\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j]:\n                dp[i] = max(dp[i], dp[j] + arr[i])\n    \n    # The result is the maximum value in dp array\n    return max(dp)\n\n# Test the function with additional test cases\nprint(max_increasing_subseq_sum([10, 20, 9, 30, 50]))  # Expected output: 60 (10, 20, 30, 50)\nprint(max_increasing_subseq_sum([3, 4, 5, 10, 15]))  # Expected output: 42 (3, 4, 5, 10, 15)\nprint(max_increasing_subseq_sum([1, 2, 3, 4, 5]))     # Expected output: 15 (1, 2, 3, 4, 5)\nprint(max_increasing_subseq_sum([5, 4, 3, 2, 1]))     # Expected output: 5 (5)\nprint(max_increasing_subseq_sum([10, 22, 9, 33, 21, 50, 41, 60, 80]))  # Expected output: 174 (10, 22, 33, 50, 60, 80)"
+      ],
+      "actions": [
+        "def max_increasing_subseq_sum(arr):\n    n = len(arr)\n    if n == 0:\n\n       return 0\n    \n    # Initialize dp array where dp[i] represents the maximum sum of increasing subsequence ending at index i\n    dp = arr[:]\n    \n    # Fill dp array\n    for i in range(1, n):\n\n       for j in range(i):\n\n           if arr[i] > arr[j]:\n\n               dp[i] = max(dp[i], dp[j] + arr[i])\n    \n    # The result is the maximum value in dp array\n    return max(dp)\n\n# Test the function\nprint(max_increasing_subseq_sum([10, 20, 9, 30, 50]))  # Output: 60 (10, 20, 30, 50)\nprint(max_increasing_subseq_sum([3, 4, 5, 10, 15]))  # Output: 42 (3, 4, 5, 10, 15)",
+        "def max_increasing_subseq_sum(arr):\n    n = len(arr)\n    if n == 0:\n\n       return 0\n    \n    # Initialize dp array where dp[i] represents the maximum sum of increasing subsequence ending at index i\n    dp = arr[:]\n    \n    # Fill dp array\n    for i in range(1, n):\n\n       for j in range(i):\n\n           if arr[i] > arr[j]:\n\n               dp[i] = max(dp[i], dp[j] + arr[i])\n    \n    # The result is the maximum value in dp array\n    return max(dp)\n\n# Test the function with additional test cases\nprint(max_increasing_subseq_sum([10, 20, 9, 30, 50]))  # Expected output: 60 (10, 20, 30, 50)\nprint(max_increasing_subseq_sum([3, 4, 5, 10, 15]))  # Expected output: 42 (3, 4, 5, 10, 15)\nprint(max_increasing_subseq_sum([1, 2, 3, 4, 5]))\n    # Expected output: 15 (1, 2, 3, 4, 5)\nprint(max_increasing_subseq_sum([5, 4, 3, 2, 1]))\n    # Expected output: 5 (5)\nprint(max_increasing_subseq_sum([10, 22, 9, 33, 21, 50, 41, 60, 80]))  # Expected output: 174 (10, 22, 33, 50, 60, 80)",
+        "def max_increasing_subseq_sum(arr):\n    n = len(arr)\n    if n == 0:\n\n       return 0\n    \n    # Initialize dp array where dp[i] represents the maximum sum of increasing subsequence ending at index i\n    dp = arr[:]\n    \n    # Fill dp array\n    for i in range(1, n):\n\n       for j in range(i):\n\n           if arr[i] > arr[j]:\n\n               dp[i] = max(dp[i], dp[j] + arr[i])\n    \n    # The result is the maximum value in dp array\n    return max(dp)\n\n# Test the function with additional test cases\nprint(max_increasing_subseq_sum([10, 20, 9, 30, 50]))  # Expected output: 60 (10, 20, 30, 50)\nprint(max_increasing_subseq_sum([3, 4, 5, 10, 15]))  # Expected output: 42 (3, 4, 5, 10, 15)\nprint(max_increasing_subseq_sum([1, 2, 3, 4, 5]))\n    # Expected output: 15 (1, 2, 3, 4, 5)\nprint(max_increasing_subseq_sum([5, 4, 3, 2, 1]))\n    # Expected output: 5 (5)\nprint(max_increasing_subseq_sum([10, 22, 9, 33, 21, 50, 41, 60, 80]))  # Expected output: 174 (10, 22, 33, 50, 60, 80)"
+      ],
+      "submitted_functions": [
+        "max_increasing_subseq_sum",
+        "max_increasing_subseq_sum",
+        "max_increasing_subseq_sum"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "input_tokens": [
+        350,
+        672,
+        1151
+      ],
+      "output_tokens": [
+        228,
+        384,
+        384
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3,
+      "elapsed_seconds": 157.17065536100017
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/food-chain",
+    "testcase": "food-chain",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 53.49042463302612,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "b7ab7300e0429cef48e5b8e665ee155c637eb688",
+            "44350fa458954936d663637851559b50cba5314d"
+        ],
+        [
+            "6a67de163286081987332accaa9a1a725453942b",
+            "38d7bf52ce37f87688803ea8c4ef62a28601875d"
+        ]
+    ]
+}

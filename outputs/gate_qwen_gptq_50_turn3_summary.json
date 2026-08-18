@@ -1,0 +1,19 @@
+{
+  "source": "量化Agent实验/outputs/gate_qwen_gptq_50_turn3.json",
+  "task_count": 50,
+  "turn0_solved": 22,
+  "turn0_pass_at_1": 0.44,
+  "final_solved": 23,
+  "final_success_rate": 0.46,
+  "recovered_after_feedback": 1,
+  "recovery_rate_among_initial_failures": 0.03571428571428571,
+  "partial_credit_tasks": 4,
+  "average_turns": 2.1,
+  "total_model_outputs": 105,
+  "format_repairs": 103,
+  "format_repair_rate": 0.9809523809523809,
+  "submitted_functions": 103,
+  "execution_errors": 2,
+  "input_tokens": 50837,
+  "output_tokens": 8251
+}

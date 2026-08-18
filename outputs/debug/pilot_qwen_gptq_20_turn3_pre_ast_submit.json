@@ -1,0 +1,657 @@
+{
+  "13": {
+    "task_id": 13,
+    "query": "Write a python function to find the volume of a triangular prism.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef volume_of_triangular_prism(base, height, length):\n    return (base * height * length) / 2\n```"
+      ],
+      "actions": [
+        "def volume_of_triangular_prism(base, height, length):\n    return (base * height * length) / 2"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 3
+    }
+  },
+  "42": {
+    "task_id": 42,
+    "query": "Write a function to find sequences of lowercase letters joined with an underscore using regex.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\nimport re\n\ndef find_sequences(text):\n    pattern = r'[a-z]+_[a-z]+'\n    matches = re.findall(pattern, text)\n    return matches\n```",
+        "```python\nimport re\n\ndef find_sequences(text):\n    pattern = r'\\b[a-z]+_[a-z]+\\b'\n    matches = re.findall(pattern, text)\n    return matches\n```",
+        "```python\nimport re\n\ndef find_sequences(text):\n    pattern = r'\\b[a-z]+_[a-z]+\\b'\n    matches = re.findall(pattern, text)\n    return matches\n```"
+      ],
+      "actions": [
+        "import re\n\ndef find_sequences(text):\n    pattern = r'[a-z]+_[a-z]+'\n    matches = re.findall(pattern, text)\n    return matches",
+        "import re\n\ndef find_sequences(text):\n    pattern = r'\\b[a-z]+_[a-z]+\\b'\n    matches = re.findall(pattern, text)\n    return matches",
+        "import re\n\ndef find_sequences(text):\n    pattern = r'\\b[a-z]+_[a-z]+\\b'\n    matches = re.findall(pattern, text)\n    return matches"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}",
+        "{'output': '', 'error': ''}",
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        0,
+        0,
+        0
+      ]
+    },
+    "summary": {
+      "max_reward": 0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "84": {
+    "task_id": 84,
+    "query": "Write a function to find the surface area of a sphere.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\nimport math\n\ndef surface_area_of_sphere(radius):\n    return 4 * math.pi * radius ** 2\n```",
+        "```python\nimport math\n\ndef surface_area_of_sphere(radius):\n    if radius <= 0:\n        raise ValueError(\"Radius must be positive\")\n    return 4 * math.pi * radius ** 2\n```",
+        "```python\nimport math\n\ndef surface_area_of_sphere(radius):\n    if radius <= 0:\n        raise ValueError(\"Radius must be positive\")\n    return 4 * math.pi * radius ** 2\n```"
+      ],
+      "actions": [
+        "import math\n\ndef surface_area_of_sphere(radius):\n    return 4 * math.pi * radius ** 2",
+        "import math\n\ndef surface_area_of_sphere(radius):\n    if radius <= 0:\n        raise ValueError(\"Radius must be positive\")\n    return 4 * math.pi * radius ** 2",
+        "import math\n\ndef surface_area_of_sphere(radius):\n    if radius <= 0:\n        raise ValueError(\"Radius must be positive\")\n    return 4 * math.pi * radius ** 2"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}",
+        "{'output': '', 'error': ''}",
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        0,
+        0,
+        0
+      ]
+    },
+    "summary": {
+      "max_reward": 0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "201": {
+    "task_id": 201,
+    "query": "Write a function to remove even characters in a string.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef remove_even_characters(s):\n    return ''.join([s[i] for i in range(len(s)) if (i + 1) % 2 != 0])\n```"
+      ],
+      "actions": [
+        "def remove_even_characters(s):\n    return ''.join([s[i] for i in range(len(s)) if (i + 1) % 2 != 0])"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 3
+    }
+  },
+  "258": {
+    "task_id": 258,
+    "query": "Write a function to maximize the given two tuples.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef maximize_tuples(tup1, tup2):\n    return tuple(max(a, b) for a, b in zip(tup1, tup2))\n```",
+        "```python\ndef maximize_tuples(tup1, tup2):\n    return tuple(max(a, b) for a, b in zip(tup1, tup2))\n```",
+        "```python\ndef maximize_tuples(tup1, tup2):\n    return tuple(max(a, b) for a, b in zip(tup1, tup2))\n```"
+      ],
+      "actions": [
+        "def maximize_tuples(tup1, tup2):\n    return tuple(max(a, b) for a, b in zip(tup1, tup2))",
+        "def maximize_tuples(tup1, tup2):\n    return tuple(max(a, b) for a, b in zip(tup1, tup2))",
+        "def maximize_tuples(tup1, tup2):\n    return tuple(max(a, b) for a, b in zip(tup1, tup2))"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "296": {
+    "task_id": 296,
+    "query": "Write a function to flatten a given nested list structure.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef flatten_list(nested_list):\n    flat_list = []\n    for item in nested_list:\n        if isinstance(item, list):\n            flat_list.extend(flatten_list(item))\n        else:\n            flat_list.append(item)\n    return flat_list\n```"
+      ],
+      "actions": [
+        "def flatten_list(nested_list):\n    flat_list = []\n    for item in nested_list:\n\n       if isinstance(item, list):\n\n           flat_list.extend(flatten_list(item))\n\n       else:\n\n           flat_list.append(item)\n    return flat_list"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 3
+    }
+  },
+  "379": {
+    "task_id": 379,
+    "query": "Write a function to generate a two-dimensional array.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef generate_2d_array(rows, cols):\n    return [[0 for _ in range(cols)] for _ in range(rows)]\n```",
+        "```python\ndef generate_2d_array(rows, cols, default_value=0):\n    return [[default_value for _ in range(cols)] for _ in range(rows)]\n```",
+        "```python\ndef generate_2d_array(rows, cols, default_value=None):\n    return [[default_value for _ in range(cols)] for _ in range(rows)]\n```"
+      ],
+      "actions": [
+        "def generate_2d_array(rows, cols):\n    return [[0 for _ in range(cols)] for _ in range(rows)]",
+        "def generate_2d_array(rows, cols, default_value=0):\n    return [[default_value for _ in range(cols)] for _ in range(rows)]",
+        "def generate_2d_array(rows, cols, default_value=None):\n    return [[default_value for _ in range(cols)] for _ in range(rows)]"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "387": {
+    "task_id": 387,
+    "query": "Write a python function to find the highest power of 2 that is less than or equal to n.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef highest_power_of_2(n):\n    power = 0\n    while (2 ** power) <= n:\n        power += 1\n    return 2 ** (power - 1)\n```"
+      ],
+      "actions": [
+        "def highest_power_of_2(n):\n    power = 0\n    while (2 ** power) <= n:\n\n       power += 1\n    return 2 ** (power - 1)"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 3
+    }
+  },
+  "490": {
+    "task_id": 490,
+    "query": "Write a function to find the sum of geometric progression series.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef sum_of_geometric_progression(a, r, n):\n    if r == 1:\n        return a * n\n    else:\n        return a * (1 - r ** n) / (1 - r)\n```",
+        "```python\ndef sum_of_geometric_progression(a, r, n):\n    if r == 1:\n        return a * n\n    elif r != 1 and abs(r) < 1:\n        return a * (1 - r ** n) / (1 - r)\n    else:\n        raise ValueError(\"Common ratio must be less than 1 in absolute value for infinite series\")\n```",
+        "```python\ndef sum_of_geometric_progression(a, r, n):\n    if r == 1:\n        return a * n\n    elif r != 1 and abs(r) <= 1:\n        return a * (1 - r ** n) / (1 - r)\n    else:\n        raise ValueError(\"Common ratio must be less than 1 in absolute value for infinite series\")\n```"
+      ],
+      "actions": [
+        "def sum_of_geometric_progression(a, r, n):\n    if r == 1:\n\n       return a * n\n    else:\n\n       return a * (1 - r ** n) / (1 - r)",
+        "def sum_of_geometric_progression(a, r, n):\n    if r == 1:\n\n       return a * n\n    elif r != 1 and abs(r) < 1:\n\n       return a * (1 - r ** n) / (1 - r)\n    else:\n\n       raise ValueError(\"Common ratio must be less than 1 in absolute value for infinite series\")",
+        "def sum_of_geometric_progression(a, r, n):\n    if r == 1:\n\n       return a * n\n    elif r != 1 and abs(r) <= 1:\n\n       return a * (1 - r ** n) / (1 - r)\n    else:\n\n       raise ValueError(\"Common ratio must be less than 1 in absolute value for infinite series\")"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "511": {
+    "task_id": 511,
+    "query": "Write a function to count the element frequency in the mixed nested tuple.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef count_element_frequency(nested_tuple):\n    from collections import Counter\n    flattened_list = []\n    def flatten(t):\n        for i in t:\n            if isinstance(i, (list, tuple)):\n                flatten(i)\n            else:\n                flattened_list.append(i)\n    flatten(nested_tuple)\n    return dict(Counter(flattened_list))\n```",
+        "```python\ndef count_element_frequency(nested_tuple):\n    from collections import Counter\n    flattened_list = []\n    def flatten(t):\n        for i in t:\n            if isinstance(i, (list, tuple)):\n                flatten(i)\n            elif isinstance(i, dict):\n                for key, value in i.items():\n                    flatten(value)\n            else:\n                flattened_list.append(i)\n    flatten(nested_tuple)\n    return dict(Counter(flattened_list))\n```",
+        "```python\ndef count_element_frequency(nested_structure):\n    from collections import Counter\n    flattened_list = []\n    \n    def flatten(structure):\n        if isinstance(structure, (list, tuple)):\n            for item in structure:\n                flatten(item)\n        elif isinstance(structure, dict):\n            for value in structure.values():\n                flatten(value)\n        else:\n            flattened_list.append(structure)\n    \n    flatten(nested_structure)\n    return dict(Counter(flattened_list))\n```"
+      ],
+      "actions": [
+        "def count_element_frequency(nested_tuple):\n    from collections import Counter\n    flattened_list = []\n    def flatten(t):\n\n       for i in t:\n\n           if isinstance(i, (list, tuple)):\n\n               flatten(i)\n\n           else:\n\n               flattened_list.append(i)\n    flatten(nested_tuple)\n    return dict(Counter(flattened_list))",
+        "def count_element_frequency(nested_tuple):\n    from collections import Counter\n    flattened_list = []\n    def flatten(t):\n\n       for i in t:\n\n           if isinstance(i, (list, tuple)):\n\n               flatten(i)\n\n           elif isinstance(i, dict):\n\n               for key, value in i.items():\n\n                   flatten(value)\n\n           else:\n\n               flattened_list.append(i)\n    flatten(nested_tuple)\n    return dict(Counter(flattened_list))",
+        "def count_element_frequency(nested_structure):\n    from collections import Counter\n    flattened_list = []\n    \n    def flatten(structure):\n\n       if isinstance(structure, (list, tuple)):\n\n           for item in structure:\n\n               flatten(item)\n\n       elif isinstance(structure, dict):\n\n           for value in structure.values():\n\n               flatten(value)\n\n       else:\n\n           flattened_list.append(structure)\n    \n    flatten(nested_structure)\n    return dict(Counter(flattened_list))"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "603": {
+    "task_id": 603,
+    "query": "Write a function to reverse words in a given string.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef reverse_words(s):\n    return ' '.join(word[::-1] for word in s.split())\n```",
+        "```python\ndef reverse_words(s):\n    return ' '.join(word[::-1] for word in s.split())\n```",
+        "```python\ndef reverse_words(s):\n    return ' '.join(word[::-1] for word in s.split())\n```"
+      ],
+      "actions": [
+        "def reverse_words(s):\n    return ' '.join(word[::-1] for word in s.split())",
+        "def reverse_words(s):\n    return ' '.join(word[::-1] for word in s.split())",
+        "def reverse_words(s):\n    return ' '.join(word[::-1] for word in s.split())"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "641": {
+    "task_id": 641,
+    "query": "Write a function to remove similar rows from the given tuple matrix.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef remove_similar_rows(matrix):\n    unique_rows = []\n    for row in matrix:\n        if row not in unique_rows:\n            unique_rows.append(row)\n    return unique_rows\n```",
+        "```python\ndef remove_similar_rows(matrix):\n    unique_rows = set(tuple(row) for row in matrix)\n    return [list(row) for row in unique_rows]\n```",
+        "```python\ndef remove_similar_rows(matrix):\n    unique_rows = []\n    for row in matrix:\n        if all(row[i] != other_row[i] for i, other_row in enumerate(unique_rows)):\n            unique_rows.append(row)\n    return unique_rows\n```"
+      ],
+      "actions": [
+        "def remove_similar_rows(matrix):\n    unique_rows = []\n    for row in matrix:\n\n       if row not in unique_rows:\n\n           unique_rows.append(row)\n    return unique_rows",
+        "def remove_similar_rows(matrix):\n    unique_rows = set(tuple(row) for row in matrix)\n    return [list(row) for row in unique_rows]",
+        "def remove_similar_rows(matrix):\n    unique_rows = []\n    for row in matrix:\n\n       if all(row[i] != other_row[i] for i, other_row in enumerate(unique_rows)):\n\n           unique_rows.append(row)\n    return unique_rows"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "664": {
+    "task_id": 664,
+    "query": "Write a python function to shift first element to the end of given list.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef shift_first_to_end(lst):\n    if len(lst) > 0:\n        lst.append(lst.pop(0))\n    return lst\n```"
+      ],
+      "actions": [
+        "def shift_first_to_end(lst):\n    if len(lst) > 0:\n\n       lst.append(lst.pop(0))\n    return lst"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 3
+    }
+  },
+  "766": {
+    "task_id": 766,
+    "query": "Write a python function to count the number of pairs whose sum is equal to \u2018sum\u2019.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef count_pairs(arr, target_sum):\n    count = 0\n    n = len(arr)\n    for i in range(n):\n        for j in range(i + 1, n):\n            if arr[i] + arr[j] == target_sum:\n                count += 1\n    return count\n```",
+        "```python\ndef count_pairs(arr, target_sum):\n    count = 0\n    n = len(arr)\n    seen = set()\n    for num in arr:\n        complement = target_sum - num\n        if complement in seen:\n            count += 1\n        seen.add(num)\n    return count\n```",
+        "```python\ndef count_pairs(arr, target_sum):\n    count = 0\n    n = len(arr)\n    arr.sort()\n    left, right = 0, n - 1\n    while left < right:\n        current_sum = arr[left] + arr[right]\n        if current_sum == target_sum:\n            count += 1\n            left += 1\n            right -= 1\n        elif current_sum < target_sum:\n            left += 1\n        else:\n            right -= 1\n    return count\n```"
+      ],
+      "actions": [
+        "def count_pairs(arr, target_sum):\n    count = 0\n    n = len(arr)\n    for i in range(n):\n\n       for j in range(i + 1, n):\n\n           if arr[i] + arr[j] == target_sum:\n\n               count += 1\n    return count",
+        "def count_pairs(arr, target_sum):\n    count = 0\n    n = len(arr)\n    seen = set()\n    for num in arr:\n\n       complement = target_sum - num\n\n       if complement in seen:\n\n           count += 1\n\n       seen.add(num)\n    return count",
+        "def count_pairs(arr, target_sum):\n    count = 0\n    n = len(arr)\n    arr.sort()\n    left, right = 0, n - 1\n    while left < right:\n\n       current_sum = arr[left] + arr[right]\n\n       if current_sum == target_sum:\n\n           count += 1\n\n           left += 1\n\n           right -= 1\n\n       elif current_sum < target_sum:\n\n           left += 1\n\n       else:\n\n           right -= 1\n    return count"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "782": {
+    "task_id": 782,
+    "query": "Write a function to convert rgb color to hsv color.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef rgb_to_hsv(r, g, b):\n    r /= 255.0\n    g /= 255.0\n    b /= 255.0\n\n    max_val = max(r, g, b)\n    min_val = min(r, g, b)\n    diff = max_val - min_val\n\n    if max_val == 0:\n        h = 0\n    elif max_val == r:\n        h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_val == g:\n        h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_val == b:\n        h = (60 * ((r - g) / diff) + 240) % 360\n\n    if max_val == 0:\n        s = 0\n    else:\n        s = (diff / max_val) * 100\n\n    v = max_val * 100\n\n    return h, s, v\n```",
+        "```python\ndef rgb_to_hsv(r, g, b):\n    r /= 255.0\n    g /= 255.0\n    b /= 255.0\n\n    max_val = max(r, g, b)\n    min_val = min(r, g, b)\n    diff = max_val - min_val\n\n    if max_val == 0:\n        h = 0\n    elif max_val == r:\n        h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_val == g:\n        h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_val == b:\n        h = (60 * ((r - g) / diff) + 240) % 360\n\n    if max_val == 0:\n        s = 0\n    else:\n        s = (diff / max_val) * 100\n\n    v = max_val * 100\n\n    return h, s, v\n```",
+        "```python\ndef rgb_to_hsv(r, g, b):\n    r /= 255.0\n    g /= 255.0\n    b /= 255.0\n\n    max_val = max(r, g, b)\n    min_val = min(r, g, b)\n    diff = max_val - min_val\n\n    if max_val == 0:\n        h = 0\n    elif max_val == r:\n        h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_val == g:\n        h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_val == b:\n        h = (60 * ((r - g) / diff) + 240) % 360\n\n    if max_val == 0:\n        s = 0\n    else:\n        s = (diff / max_val) * 100\n\n    v = max_val * 100\n\n    return h, s, v\n```"
+      ],
+      "actions": [
+        "def rgb_to_hsv(r, g, b):\n    r /= 255.0\n    g /= 255.0\n    b /= 255.0\n\n    max_val = max(r, g, b)\n    min_val = min(r, g, b)\n    diff = max_val - min_val\n\n    if max_val == 0:\n\n       h = 0\n    elif max_val == r:\n\n       h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_val == g:\n\n       h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_val == b:\n\n       h = (60 * ((r - g) / diff) + 240) % 360\n\n    if max_val == 0:\n\n       s = 0\n    else:\n\n       s = (diff / max_val) * 100\n\n    v = max_val * 100\n\n    return h, s, v",
+        "def rgb_to_hsv(r, g, b):\n    r /= 255.0\n    g /= 255.0\n    b /= 255.0\n\n    max_val = max(r, g, b)\n    min_val = min(r, g, b)\n    diff = max_val - min_val\n\n    if max_val == 0:\n\n       h = 0\n    elif max_val == r:\n\n       h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_val == g:\n\n       h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_val == b:\n\n       h = (60 * ((r - g) / diff) + 240) % 360\n\n    if max_val == 0:\n\n       s = 0\n    else:\n\n       s = (diff / max_val) * 100\n\n    v = max_val * 100\n\n    return h, s, v",
+        "def rgb_to_hsv(r, g, b):\n    r /= 255.0\n    g /= 255.0\n    b /= 255.0\n\n    max_val = max(r, g, b)\n    min_val = min(r, g, b)\n    diff = max_val - min_val\n\n    if max_val == 0:\n\n       h = 0\n    elif max_val == r:\n\n       h = (60 * ((g - b) / diff) + 360) % 360\n    elif max_val == g:\n\n       h = (60 * ((b - r) / diff) + 120) % 360\n    elif max_val == b:\n\n       h = (60 * ((r - g) / diff) + 240) % 360\n\n    if max_val == 0:\n\n       s = 0\n    else:\n\n       s = (diff / max_val) * 100\n\n    v = max_val * 100\n\n    return h, s, v"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    "summary": {
+      "max_reward": 0.6666666666666666,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "809": {
+    "task_id": 809,
+    "query": "Write a function to iterate over elements repeating each as many times as its count.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef repeat_elements(elements):\n    result = []\n    for element, count in elements.items():\n        result.extend([element] * count)\n    return result\n```",
+        "```python\ndef repeat_elements(elements):\n    result = []\n    for element, count in elements.items():\n        result.extend([element] * count)\n    return result\n```",
+        "```python\ndef repeat_elements(elements):\n    result = []\n    for element, count in elements.items():\n        result.extend([element] * count)\n    return result\n```"
+      ],
+      "actions": [
+        "def repeat_elements(elements):\n    result = []\n    for element, count in elements.items():\n\n       result.extend([element] * count)\n    return result",
+        "def repeat_elements(elements):\n    result = []\n    for element, count in elements.items():\n\n       result.extend([element] * count)\n    return result",
+        "def repeat_elements(elements):\n    result = []\n    for element, count in elements.items():\n\n       result.extend([element] * count)\n    return result"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "839": {
+    "task_id": 839,
+    "query": "Write a python function to check whether the roots of a quadratic equation are numerically equal but opposite in sign or not.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef check_roots(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant == 0:\n        root = -b / (2 * a)\n        return root != 0 and root == -root\n    return False\n```",
+        "```python\ndef check_roots(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant == 0:\n        root = -b / (2 * a)\n        return root != 0 and root == -root\n    return False\n```",
+        "```python\ndef check_roots(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant == 0:\n        root = -b / (2 * a)\n        return root != 0 and root == -root\n    return False\n```"
+      ],
+      "actions": [
+        "def check_roots(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant == 0:\n\n       root = -b / (2 * a)\n\n       return root != 0 and root == -root\n    return False",
+        "def check_roots(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant == 0:\n\n       root = -b / (2 * a)\n\n       return root != 0 and root == -root\n    return False",
+        "def check_roots(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant == 0:\n\n       root = -b / (2 * a)\n\n       return root != 0 and root == -root\n    return False"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  },
+  "876": {
+    "task_id": 876,
+    "query": "Write a python function to sort the given string.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef sort_string(s):\n    return ''.join(sorted(s))\n```"
+      ],
+      "actions": [
+        "def sort_string(s):\n    return ''.join(sorted(s))"
+      ],
+      "format_repairs": [
+        true
+      ],
+      "observations": [
+        "{'output': '', 'error': ''}"
+      ],
+      "rewards": [
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 1,
+      "turns_max": 3
+    }
+  },
+  "894": {
+    "task_id": 894,
+    "query": "Write a function to find the maximum sum of subsequences of given array with no adjacent elements.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef max_sum_non_adjacent(arr):\n    if not arr:\n        return 0\n    elif len(arr) == 1:\n        return arr[0]\n    \n    incl = max(arr[0], arr[1])\n    excl = 0\n    \n    for i in range(2, len(arr)):\n        excl_new = max(excl, incl)\n        incl = excl + arr[i]\n        excl = excl_new\n    \n    return max(excl, incl)\n\n# Test cases\nprint(max_sum_non_adjacent([3, 2, 7, 10]))  # Output: 13\nprint(max_sum_non_adjacent([3, 2, 5, 10, 4]))  # Output: 17\nprint(max_sum_non_adjacent([5, 5, 10, 100, 10, 5]))  # Output: 110\n```",
+        "```python\ndef max_sum_non_adjacent(arr):\n    n = len(arr)\n    if n == 0:\n        return 0\n    elif n == 1:\n        return arr[0]\n    \n    dp = [0] * n\n    dp[0] = arr[0]\n    dp[1] = max(arr[0], arr[1])\n    \n    for i in range(2, n):\n        dp[i] = max(dp[i-1], dp[i-2] + arr[i])\n    \n    return dp[n-1]\n\n# Test cases\nprint(max_sum_non_adjacent([3, 2, 7, 10]))  # Output: 13\nprint(max_sum_non_adjacent([3, 2, 5, 10, 4]))  # Output: 17\nprint(max_sum_non_adjacent([5, 5, 10, 100, 10, 5]))  # Output: 110\n```"
+      ],
+      "actions": [
+        "def max_sum_non_adjacent(arr):\n    if not arr:\n\n       return 0\n    elif len(arr) == 1:\n\n       return arr[0]\n    \n    incl = max(arr[0], arr[1])\n    excl = 0\n    \n    for i in range(2, len(arr)):\n\n       excl_new = max(excl, incl)\n\n       incl = excl + arr[i]\n\n       excl = excl_new\n    \n    return max(excl, incl)\n\n# Test cases\nprint(max_sum_non_adjacent([3, 2, 7, 10]))  # Output: 13\nprint(max_sum_non_adjacent([3, 2, 5, 10, 4]))  # Output: 17\nprint(max_sum_non_adjacent([5, 5, 10, 100, 10, 5]))  # Output: 110",
+        "def max_sum_non_adjacent(arr):\n    n = len(arr)\n    if n == 0:\n\n       return 0\n    elif n == 1:\n\n       return arr[0]\n    \n    dp = [0] * n\n    dp[0] = arr[0]\n    dp[1] = max(arr[0], arr[1])\n    \n    for i in range(2, n):\n\n       dp[i] = max(dp[i-1], dp[i-2] + arr[i])\n    \n    return dp[n-1]\n\n# Test cases\nprint(max_sum_non_adjacent([3, 2, 7, 10]))  # Output: 13\nprint(max_sum_non_adjacent([3, 2, 5, 10, 4]))  # Output: 17\nprint(max_sum_non_adjacent([5, 5, 10, 100, 10, 5]))  # Output: 110"
+      ],
+      "format_repairs": [
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "{'output': '13\\n13\\n110', 'error': ''}"
+      ],
+      "rewards": [
+        0.0,
+        1.0
+      ]
+    },
+    "summary": {
+      "max_reward": 1.0,
+      "turns_taken": 2,
+      "turns_max": 3
+    }
+  },
+  "949": {
+    "task_id": 949,
+    "query": "Write a function to display sign of the chinese zodiac for given year.",
+    "turn_history": {
+      "raw_outputs": [
+        "```python\ndef chinese_zodiac(year):\n    animals = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    signs = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    return signs[(year - 4) % 12]\n```",
+        "```python\ndef chinese_zodiac(year):\n    animals = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    signs = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    return signs[(year - 4) % 12]\n```",
+        "```python\ndef chinese_zodiac(year):\n    animals = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    signs = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    return signs[(year - 4) % 12]\n```"
+      ],
+      "actions": [
+        "def chinese_zodiac(year):\n    animals = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    signs = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    return signs[(year - 4) % 12]",
+        "def chinese_zodiac(year):\n    animals = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    signs = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    return signs[(year - 4) % 12]",
+        "def chinese_zodiac(year):\n    animals = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    signs = [\"Monkey\", \"Rooster\", \"Dog\", \"Pig\", \"Rat\", \"Ox\", \"Tiger\", \"Rabbit\", \"Dragon\", \"Snake\", \"Horse\", \"Sheep\"]\n    return signs[(year - 4) % 12]"
+      ],
+      "format_repairs": [
+        true,
+        true,
+        true
+      ],
+      "observations": [
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again.",
+        "Test case did not pass. Please try again."
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "summary": {
+      "max_reward": 0.0,
+      "turns_taken": 3,
+      "turns_max": 3
+    }
+  }
+}

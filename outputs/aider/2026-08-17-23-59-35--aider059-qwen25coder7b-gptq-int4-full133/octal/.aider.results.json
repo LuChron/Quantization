@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-23-59-35--aider059-qwen25coder7b-gptq-int4-full133/octal",
+    "testcase": "octal",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 21.81636333465576,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "bfbb215115d685c639d4973729d36198ee0469d3",
+            "019677a0b2b80b1cc4f332d1e542321b21046787"
+        ],
+        [
+            "bbe5a4c845f01ac7f193632ed63bc06b7cfd31d4",
+            "06ae69ea68e336797e16cb319bbbbd3a6c083941"
+        ]
+    ]
+}

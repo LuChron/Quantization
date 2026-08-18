@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-17-17-03-26--aider059-qwen25coder7b-fp16-full133/rail-fence-cipher",
+    "testcase": "rail-fence-cipher",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 30.323612451553345,
+    "test_timeouts": 1,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "7b1d24769ed50c03ba6b62974d73aabde3db5713",
+            "b990137e27e20a6e79bbb043a279f41bd136e13e"
+        ],
+        [
+            "e6418d9078d4760bc5f94acc63ad0ef279f9105a",
+            "047f0da0f8817b4eb25bd2e59b1cd97ff25473b7"
+        ]
+    ]
+}

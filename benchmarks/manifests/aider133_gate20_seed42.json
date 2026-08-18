@@ -1,0 +1,32 @@
+{
+  "benchmark": "Aider legacy code editing benchmark",
+  "aider_version": "v0.59.2.dev",
+  "aider_commit": "7729974253e5064d88fbc13d6c7228f3a98ec31a",
+  "exercism_commit": "c230448e3f9a2aefd3b0198c9fad8d6efc3b09c2",
+  "population_size": 133,
+  "selection": "random.Random(42).sample(sorted(task_names), 20), then sorted",
+  "seed": 42,
+  "task_list_sha256": "0456c6144ce8b05777087aaec3b351003d7cba6b1b878ddd82e4b829df8ee654",
+  "tasks": [
+    "anagram",
+    "armstrong-numbers",
+    "atbash-cipher",
+    "complex-numbers",
+    "connect",
+    "darts",
+    "difference-of-squares",
+    "etl",
+    "isbn-verifier",
+    "largest-series-product",
+    "leap",
+    "ledger",
+    "list-ops",
+    "matching-brackets",
+    "palindrome-products",
+    "pangram",
+    "series",
+    "sgf-parsing",
+    "square-root",
+    "wordy"
+  ]
+}
