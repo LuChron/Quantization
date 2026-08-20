@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/affine-cipher",
+    "testcase": "affine-cipher",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 56.68184185028076,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "5ddba22de32c7671cf483924c048bec68ea84b73",
+            "bb5fc2b5b242588ebc159c31db17fd4a56c1a7e0"
+        ],
+        [
+            "c586d3fea224a1be82e04f30b8be9a5bf8609be3",
+            "bf91dcafdd81b06a5209685d5b5a3e805929c484"
+        ]
+    ]
+}

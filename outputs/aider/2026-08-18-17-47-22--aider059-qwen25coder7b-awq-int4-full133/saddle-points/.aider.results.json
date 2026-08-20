@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/saddle-points",
+    "testcase": "saddle-points",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 27.616190910339355,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "f77a3ff1e5b4a4c1352d1ac26f628e9be00ae20a",
+            "6ff2d43d763b4753ba002ed7df17625c91dc02d4"
+        ],
+        [
+            "558b198d3906c944f4feb7e212fc0969041036e4",
+            "dc60fde52cc7fcf381ec342ec291f8e185eeb968"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-34-51--aider059-qwen25coder7b-awq-int4-gate20-seed42/darts",
+    "testcase": "darts",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 29.40090847015381,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "5baa8a60c475a2a00220292f93ea725c34b457d4",
+            "392046c6110b1405cacdc89d90d0deced70f350a"
+        ],
+        [
+            "5c47d1cf50c63264b50dd9b36b9b59c7e3634677",
+            "ef3c476cd261bb1e6fc6ea12cccee470afc98836"
+        ]
+    ]
+}

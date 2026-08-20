@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/bowling",
+    "testcase": "bowling",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 91.13272285461426,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "1ef796dc3d2f0a4d3c525c57366765780466cddc",
+            "ad0fb9727c8f52cd1eaa4a8b30e9d4cfc66e4920"
+        ],
+        [
+            "75d01f4e896d82f12db6cf0eb4482130a2adf5e6",
+            "1aeae0b995f8363929fd45444142037adb7f73bd"
+        ]
+    ]
+}

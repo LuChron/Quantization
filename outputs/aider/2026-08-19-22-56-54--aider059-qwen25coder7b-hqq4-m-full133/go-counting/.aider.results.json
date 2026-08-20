@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/go-counting",
+    "testcase": "go-counting",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 408.44753646850586,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "3a9d9fab9b7a7b455e55e1d6a0651e506a2cefc5",
+            "78cb47577c85e31b8ce39498cfb37d922373a454"
+        ],
+        [
+            "f23aa7919b4c76821d05c50bbd8d34ac3b1e691a",
+            "4ca36c0a205e05bc8676bd77e77be89be81bf739"
+        ]
+    ]
+}

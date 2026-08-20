@@ -1,0 +1,26 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/raindrops",
+    "testcase": "raindrops",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 19.10189914703369,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "4691d96aad03d8307d45e5fcecb92aa8a7c11340",
+            "336833e1f184f3382b6e64b5590fb7583a93c8f2"
+        ]
+    ]
+}

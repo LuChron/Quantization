@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/circular-buffer",
+    "testcase": "circular-buffer",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 47.21647047996521,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "81745e6f4f76508e67b7eaa95a6e5e2eff6716dc",
+            "915290c6f6058e23ed9fce7b771667052c5a826c"
+        ],
+        [
+            "556f91e95ddbc43849809d97b2478ae8fd7fea3d",
+            "b9000b41688e11666560e0eb277760b619ac09c8"
+        ]
+    ]
+}

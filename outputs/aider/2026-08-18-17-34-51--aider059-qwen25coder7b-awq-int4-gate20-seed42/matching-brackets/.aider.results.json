@@ -1,0 +1,26 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-34-51--aider059-qwen25coder7b-awq-int4-gate20-seed42/matching-brackets",
+    "testcase": "matching-brackets",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 26.915458917617798,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "25732471f7093b95dd3d2c0fb42b3579324b01b4",
+            "b597c470df0fe36673976d4171156e8824e55be4"
+        ]
+    ]
+}

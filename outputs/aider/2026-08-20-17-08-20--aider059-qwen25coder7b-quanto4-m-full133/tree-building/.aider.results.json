@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/tree-building",
+    "testcase": "tree-building",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 34.78404879570007,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "214b8f65ca440f74b308679b1a6f6390a5250135",
+            "8cef780215253d028151866b4354459b868083fc"
+        ],
+        [
+            "c7ffaa4958c49dc41a557d404b49b14557365c7b",
+            "8ad90ef5b02329e3cadeca42439ca1fa467851d7"
+        ]
+    ]
+}

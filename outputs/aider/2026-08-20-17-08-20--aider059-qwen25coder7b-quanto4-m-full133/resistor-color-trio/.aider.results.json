@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/resistor-color-trio",
+    "testcase": "resistor-color-trio",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 28.477662801742554,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "085fd94a8412dba14b901ddbe3c6b00bb2fa0b6b",
+            "588dc4b5a8228af35de31e1971247597d3488846"
+        ],
+        [
+            "27749ae7e7760b1f3149e88f6478e43a5260528a",
+            "96560e3479d241a2ae8a5aa7f0b1f41775ba6a7c"
+        ]
+    ]
+}

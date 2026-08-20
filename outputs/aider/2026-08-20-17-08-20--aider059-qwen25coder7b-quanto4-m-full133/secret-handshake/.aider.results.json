@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/secret-handshake",
+    "testcase": "secret-handshake",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 13.465433835983276,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "9ec33349deab4081029a7cd66447045f08dd5074",
+            "3b31e250a6e72dfaed5c138595b6811a6ed71c4d"
+        ],
+        [
+            "8dcd6551b434e453818d471c32632264d4cab648",
+            "f07daf4f4ce6862b4fbab0c309784e7b5954211a"
+        ]
+    ]
+}

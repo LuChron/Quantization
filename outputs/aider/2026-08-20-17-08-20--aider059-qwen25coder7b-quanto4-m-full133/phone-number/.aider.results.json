@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/phone-number",
+    "testcase": "phone-number",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 29.69761300086975,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "ab3b05cd642f01a016014bc8f7b238faff7b2463",
+            "2739b95be0ada73719e576ba359c38a86035f1e3"
+        ],
+        [
+            "c2def3f028dfeafd13a24da37056560cf7ac7248",
+            "9de75cdc6a6c5b2a19b107aab1cfd5856d8aa3dd"
+        ]
+    ]
+}

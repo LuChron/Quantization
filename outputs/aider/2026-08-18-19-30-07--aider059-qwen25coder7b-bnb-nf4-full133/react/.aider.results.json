@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/react",
+    "testcase": "react",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 51.630199909210205,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "5019c4d612f14abb7d4eee907b4e7d1ac371110e",
+            "c9ecfc1607458ba4ee6c5ee5049753c8256013c6"
+        ],
+        [
+            "dbdc247683680e6039ebab48b3576bfb183c320d",
+            "adefb9c082983d2c1ee1eb6c35e1c127b04da270"
+        ]
+    ]
+}

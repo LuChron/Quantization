@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/minesweeper",
+    "testcase": "minesweeper",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 25.11195731163025,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "1c9a3bc87f96d0d79a3c6bf2625687a3d78060bf",
+            "35446a63af8495e38c43123865406ba14a7809c1"
+        ],
+        [
+            "6f638643fa09755d160630958ae8540a28907b52",
+            "4aed4386929117b762db6a1f0f18be1c26ff857b"
+        ]
+    ]
+}

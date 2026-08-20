@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/dominoes",
+    "testcase": "dominoes",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 50.39685320854187,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "3238dc3657f2989ec8ab385c910704a53c1abc89",
+            "c42b936da4da3ffb519ef73924ffc07d8d0bd1ba"
+        ],
+        [
+            "99d869ea0bdce723a79770d930822a19158dbee6",
+            "2ff27757f7dba8a234ddc00b8961a173c71c05be"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/rest-api",
+    "testcase": "rest-api",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 106.93213725090027,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "1185fdc0c393ff894c50b674966498dd5bdf2c30",
+            "a5bea1d66602f33631f17b77ec9023efd1f2d435"
+        ],
+        [
+            "1ad0a8826f2947697f950a06f87a67ccc1a0d1b6",
+            "cf774ca269b7c4fd1370891d4828838511f580d8"
+        ],
+        [
+            "a3f12265df630bab626bf4a367b167955ed7a860",
+            "a4c6b715c17f8501f9bdb64c4dbdc3c9902b2f9c"
+        ]
+    ]
+}

@@ -21,8 +21,10 @@ from __future__ import annotations
 
 import argparse
 import ast
+import copy
 import json
 import os
+from pathlib import Path
 import re
 import threading
 import time
@@ -32,7 +34,12 @@ import torch
 from fastapi import FastAPI, Request
 from transformers import AutoTokenizer, StoppingCriteria, StoppingCriteriaList
 
-_GLOBAL = {"model": None, "tokenizer": None, "model_name": None}
+_GLOBAL = {
+    "model": None,
+    "tokenizer": None,
+    "model_name": None,
+    "generation_kwargs": {},
+}
 _LOCK = threading.Lock()
 
 
@@ -42,8 +49,41 @@ _LOCK = threading.Lock()
 def load_model(
     model_path: str,
     fp16: bool = False,
+    awq: bool = False,
+    bnb: bool = False,
+    hqq_bits: int | None = None,
+    quanto_bits: int | None = None,
+    kv_backend: str | None = None,
+    kv_bits: int | None = None,
     cpu_offload_head: bool = False,
+    served_model_name: str | None = None,
 ) -> None:
+    config_path = Path(model_path) / "config.json"
+    if not config_path.is_file():
+        raise FileNotFoundError(f"missing model config: {config_path}")
+    config = json.loads(config_path.read_text(encoding="utf-8"))
+    quant_method = (config.get("quantization_config") or {}).get("quant_method")
+
+    runtime_quant = bnb or hqq_bits is not None or quanto_bits is not None
+    expected_method = None if (fp16 or runtime_quant) else ("awq" if awq else "gptq")
+    if quant_method != expected_method:
+        if fp16:
+            mode = "FP16"
+        elif bnb:
+            mode = "BNB"
+        elif hqq_bits is not None:
+            mode = f"HQQ{hqq_bits}"
+        elif quanto_bits is not None:
+            mode = f"QUANTO{quanto_bits}"
+        else:
+            mode = expected_method.upper()
+        raise ValueError(
+            f"refusing to load {model_path!r} in {mode} mode: "
+            f"config.json quant_method={quant_method!r}"
+        )
+    if cpu_offload_head and (fp16 or awq or runtime_quant):
+        raise ValueError("--cpu-offload-head is only supported for GPTQ mode")
+
     tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=True)
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token_id = tokenizer.eos_token_id
@@ -58,6 +98,80 @@ def load_model(
         model = AutoModelForCausalLM.from_pretrained(
             model_path,
             torch_dtype=torch.float16,
+            device_map="cuda:0",
+            trust_remote_code=True,
+        )
+        model.eval()
+    elif awq:
+        # AutoAWQ registers the AWQ implementation used internally by
+        # Transformers. Keep it in a dedicated environment because AutoAWQ
+        # pins a different Transformers release than GPTQModel.
+        from awq import AutoAWQForCausalLM  # noqa: F401
+        from transformers import AutoModelForCausalLM
+
+        print(f"[serve] loading AWQ model from {model_path!r} ...", flush=True)
+        model = AutoModelForCausalLM.from_pretrained(
+            model_path,
+            # The official checkpoint stores AWQ scales and unquantized
+            # modules in FP16. Being explicit also avoids backend-dependent
+            # dtype inference across Transformers releases.
+            torch_dtype=torch.float16,
+            device_map="cuda:0",
+            trust_remote_code=True,
+        )
+        model.eval()
+    elif bnb:
+        from transformers import AutoModelForCausalLM, BitsAndBytesConfig
+
+        quantization_config = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_quant_type="nf4",
+            bnb_4bit_use_double_quant=True,
+            bnb_4bit_compute_dtype=torch.float16,
+        )
+        print(
+            f"[serve] loading BNB NF4 + double-quant model from {model_path!r} ...",
+            flush=True,
+        )
+        model = AutoModelForCausalLM.from_pretrained(
+            model_path,
+            quantization_config=quantization_config,
+            dtype=torch.float16,
+            device_map="cuda:0",
+            trust_remote_code=True,
+        )
+        model.eval()
+    elif hqq_bits is not None:
+        from transformers import AutoModelForCausalLM, HqqConfig
+
+        quantization_config = HqqConfig(nbits=hqq_bits, group_size=64)
+        print(
+            f"[serve] quantizing {model_path!r} on load with HQQ {hqq_bits}-bit "
+            "(group_size=64) ...",
+            flush=True,
+        )
+        model = AutoModelForCausalLM.from_pretrained(
+            model_path,
+            quantization_config=quantization_config,
+            # Match the APR replication package: HQQ uses its default FP32
+            # compute path. Forcing only the surrounding model to FP16 creates
+            # a Half/Float matmul mismatch in hqq 0.2.8.post1.
+            device_map="cuda:0",
+            trust_remote_code=True,
+        )
+        model.eval()
+    elif quanto_bits is not None:
+        from transformers import AutoModelForCausalLM, QuantoConfig
+
+        quantization_config = QuantoConfig(weights=f"int{quanto_bits}")
+        print(
+            f"[serve] quantizing {model_path!r} on load with Quanto int{quanto_bits} ...",
+            flush=True,
+        )
+        model = AutoModelForCausalLM.from_pretrained(
+            model_path,
+            quantization_config=quantization_config,
+            dtype=torch.float16,
             device_map="cuda:0",
             trust_remote_code=True,
         )
@@ -96,7 +210,23 @@ def load_model(
 
     _GLOBAL["model"] = model
     _GLOBAL["tokenizer"] = tokenizer
-    _GLOBAL["model_name"] = model_path.rstrip("/").split("/")[-1]
+    _GLOBAL["model_name"] = (
+        served_model_name or model_path.rstrip("/").split("/")[-1]
+    )
+    if kv_backend:
+        _GLOBAL["generation_kwargs"] = {
+            "cache_implementation": "quantized",
+            "cache_config": {
+                "backend": kv_backend,
+                "nbits": kv_bits,
+                "axis_key": 0,
+                "axis_value": 0,
+                "q_group_size": 64,
+                "residual_length": 128,
+            },
+        }
+    else:
+        _GLOBAL["generation_kwargs"] = {}
     print(f"[serve] model '{_GLOBAL['model_name']}' loaded.", flush=True)
 
 
@@ -142,6 +272,10 @@ def _generate(prompt: str, max_tokens: int, temperature: float, top_p: float,
         eos_token_id=tokenizer.eos_token_id,
         num_return_sequences=n,
     )
+    # GenerationConfig consumes/mutates nested cache_config fields (including
+    # ``backend``). Reusing the same dict would make later requests silently
+    # fall back to the default Quanto cache even when HQQ was requested.
+    gen_kwargs.update(copy.deepcopy(_GLOBAL["generation_kwargs"]))
     if do_sample:
         gen_kwargs["temperature"] = temperature
 
@@ -641,10 +775,48 @@ def main():
     parser.add_argument("--model", required=True)
     parser.add_argument("--port", type=int, default=7777)
     parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "--fp16",
         action="store_true",
         help="load plain fp16 weights via transformers (no quantization, no CPU offload)",
+    )
+    mode.add_argument(
+        "--awq",
+        action="store_true",
+        help="load AWQ weights via Transformers/AutoAWQ",
+    )
+    mode.add_argument(
+        "--bnb",
+        action="store_true",
+        help="quantize plain weights at load time with BNB NF4 + double quantization",
+    )
+    mode.add_argument(
+        "--hqq-bits",
+        type=int,
+        choices=(3, 4, 8),
+        help="quantize plain weights at load time with HQQ and group_size=64",
+    )
+    mode.add_argument(
+        "--quanto-bits",
+        type=int,
+        choices=(4, 8),
+        help="quantize plain weights at load time with Quanto int4 or int8",
+    )
+    parser.add_argument(
+        "--kv-backend",
+        choices=("hqq", "quanto"),
+        help="quantize only the generation KV cache with this backend",
+    )
+    parser.add_argument(
+        "--kv-bits",
+        type=int,
+        choices=(2, 4, 8),
+        help="KV-cache bit width; valid choices depend on --kv-backend",
+    )
+    parser.add_argument(
+        "--served-model-name",
+        help="model id exposed by /v1/models (defaults to the model directory name)",
     )
     parser.add_argument(
         "--cpu-offload-head",
@@ -653,10 +825,24 @@ def main():
     )
     args = parser.parse_args()
 
+    if (args.kv_backend is None) != (args.kv_bits is None):
+        parser.error("--kv-backend and --kv-bits must be specified together")
+    if args.kv_backend == "quanto" and args.kv_bits not in (2, 4):
+        parser.error("Quanto KV cache supports only 2-bit and 4-bit")
+    if args.kv_backend == "hqq" and args.kv_bits not in (2, 4, 8):
+        parser.error("HQQ KV cache supports only 2-bit, 4-bit and 8-bit")
+
     load_model(
         args.model,
         fp16=args.fp16,
+        awq=args.awq,
+        bnb=args.bnb,
+        hqq_bits=args.hqq_bits,
+        quanto_bits=args.quanto_bits,
+        kv_backend=args.kv_backend,
+        kv_bits=args.kv_bits,
         cpu_offload_head=args.cpu_offload_head,
+        served_model_name=args.served_model_name,
     )
 
     import uvicorn

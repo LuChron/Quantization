@@ -1,0 +1,26 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/rna-transcription",
+    "testcase": "rna-transcription",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        true
+    ],
+    "cost": 0.0,
+    "duration": 9.230899810791016,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "3f921bf7e49cfde06597e8c80bab5d7a10e43a3f",
+            "bf2d2ebbf0fe5071d5540931c5cf7beda6dcc02f"
+        ]
+    ]
+}

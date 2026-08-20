@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/resistor-color-expert",
+    "testcase": "resistor-color-expert",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 46.000494718551636,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "e994c9e000ff598288c05df57a2dfa335f047947",
+            "ea65d5aa013d5305cd03158cf1c6c9892c751b82"
+        ],
+        [
+            "4eb66e92289373ac78be4dcf7b6c7f90ba3028ac",
+            "f6817ae424b075b0b63ad737c22c214f509455de"
+        ]
+    ]
+}

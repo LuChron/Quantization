@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/tournament",
+    "testcase": "tournament",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 34.57646298408508,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "f546265aa0b6c3dce51d2b891e4faedea95e7df6",
+            "e0e5988574b9701d298c22e2e5378ac4bb94dce9"
+        ],
+        [
+            "794d42297b5c9b264a8ca5c07b67c644deb9c573",
+            "9d0d2868921358f25de4adf5a64845d0ab773c2a"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/atbash-cipher",
+    "testcase": "atbash-cipher",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 44.73519277572632,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "78360f8f9941c5d5a2a57d1df539e27756de46ac",
+            "18b589c60155a46836bbe7f89e3668bb5353008f"
+        ],
+        [
+            "25538ebe0d6994a419f4c20c5121d43c04c8764f",
+            "3d46696f6f00155c09b63235e4ad15a0fb0b15ad"
+        ]
+    ]
+}

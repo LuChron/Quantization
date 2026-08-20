@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/bottle-song",
+    "testcase": "bottle-song",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 137.36801528930664,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "18a1fa699dd18b687e89f83e0b599373b95d2e6a",
+            "1ada0b59ea2b3436cf49864f6b1892f864b126e1"
+        ],
+        [
+            "8d4c8535070fd0f12ee87592bf8e1689c113cfe5",
+            "2e52bdfc051540e4527df13df850e1c1d810a7de"
+        ]
+    ]
+}

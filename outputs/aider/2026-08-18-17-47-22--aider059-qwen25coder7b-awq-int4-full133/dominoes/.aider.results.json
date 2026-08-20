@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/dominoes",
+    "testcase": "dominoes",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 26.952145099639893,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "8ef07b2000e1ea6c3b2d166a3dddfa91f48309f1",
+            "936a1d4c7e708b5ec10c993a40bcba45ac489d1c"
+        ],
+        [
+            "07fb714b1627649c447510e7fabf2bbbff99fe24",
+            "3a2efeb1fb25192f331d27459be75150ed0b79c1"
+        ]
+    ]
+}

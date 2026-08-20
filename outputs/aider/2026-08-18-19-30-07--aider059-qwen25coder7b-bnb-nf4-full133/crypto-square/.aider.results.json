@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/crypto-square",
+    "testcase": "crypto-square",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 36.83409643173218,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "20037242aec83a9ee65a2d65288bf9eefcc8d89e",
+            "eea08ff79145d4715c6d96a7ecba9b711d879e07"
+        ],
+        [
+            "4b4c9468d24e5ad10fe4f921a380189ad024b07b",
+            "919e6ea7ae3d9e0a26f7e239080fe1500c3034e5"
+        ]
+    ]
+}

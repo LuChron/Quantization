@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/tree-building",
+    "testcase": "tree-building",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 46.39196062088013,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "96e3ecb3a1ff2504efbff62960aff8707a2c2cfe",
+            "b24c88120cdc28515d34badcda1ec7533aa6a9e2"
+        ],
+        [
+            "4c6eced1751a09cff3e122e54970654c937be8e8",
+            "797f0f4e302570eef859b9682212a5237257b790"
+        ]
+    ]
+}

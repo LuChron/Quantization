@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/food-chain",
+    "testcase": "food-chain",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 46.40038585662842,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "54e66efd4498af73f7916d34ea8e5b7488ec50e8",
+            "1477be9ac608a59741c37b3c42396163ffa1df72"
+        ],
+        [
+            "a976c563130139aaef3fd40a87604cb965c6dc06",
+            "31b9b5db9cf4e2e0ca5153a1d3dfa7d144226e4b"
+        ]
+    ]
+}

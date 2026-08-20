@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/wordy",
+    "testcase": "wordy",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 237.0606119632721,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "0f7d1a69fd1c670e07e431135047c87cf64b1979",
+            "71e99e45835fe57cac9def4b6e87cfab095dfb60"
+        ],
+        [
+            "85c7106dd94449b7c74820d8861ba94c9eccbd7b",
+            "ef30c71678fd296fa0fdd816138f3b92aa67ca9a"
+        ]
+    ]
+}

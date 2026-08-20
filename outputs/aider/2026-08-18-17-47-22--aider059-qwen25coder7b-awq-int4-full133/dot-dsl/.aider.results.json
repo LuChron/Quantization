@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/dot-dsl",
+    "testcase": "dot-dsl",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 53.694973945617676,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "67b1f6a1dfdd7d8f1274edbd0914f290d5b2a640",
+            "95fb6b4396025ddd66cda5175a46ca11eda3c37e"
+        ],
+        [
+            "db851f1364841d9363827f5a0ac1011d1cd6a705",
+            "2a0456f70333ed3633457340bae5c8394afdf389"
+        ]
+    ]
+}

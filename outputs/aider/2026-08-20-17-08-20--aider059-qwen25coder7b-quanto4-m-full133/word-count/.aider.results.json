@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/word-count",
+    "testcase": "word-count",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 22.65544843673706,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "c2357eb78715e7982b0c82ced59f2a8e124413d8",
+            "c2c96967b074ebf11662ce7e68b925d3fb83b637"
+        ],
+        [
+            "b42492102acf36160c49fa900e612834c605b146",
+            "3ca0129fd7a6f4dae991fb4615d45afe55961370"
+        ]
+    ]
+}

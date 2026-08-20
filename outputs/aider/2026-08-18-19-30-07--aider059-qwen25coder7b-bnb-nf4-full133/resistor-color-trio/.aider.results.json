@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/resistor-color-trio",
+    "testcase": "resistor-color-trio",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 43.55696630477905,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "9b6d62eb1aa1d823362f6959cde718e38c41add7",
+            "a221eff23b0c6ee69c43dae89f2faa12ba2faea0"
+        ],
+        [
+            "9d4dd554906c9babf18169a0d2a4c7fdc38326cb",
+            "3ebc752e4751a91c15aacad0f79bb2d5365d56f2"
+        ]
+    ]
+}

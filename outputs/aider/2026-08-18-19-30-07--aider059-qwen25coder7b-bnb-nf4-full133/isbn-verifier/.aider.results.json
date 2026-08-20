@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/isbn-verifier",
+    "testcase": "isbn-verifier",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 29.575377464294434,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "b289ee227ae8cbf6d51e43b59d03a4f3aa99a912",
+            "3b89a1e3c82b5262ff0ada5ba6ae71f5dcf91d13"
+        ],
+        [
+            "6ce8925d0e3a5b6c691ab2a4e9f5dabd924a2f8b",
+            "2de67b6dd659f051f135ee29d3dab19baf62c491"
+        ]
+    ]
+}

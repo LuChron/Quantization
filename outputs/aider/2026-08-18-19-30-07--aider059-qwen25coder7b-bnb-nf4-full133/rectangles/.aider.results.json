@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/rectangles",
+    "testcase": "rectangles",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 34.43990707397461,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "82269b8177f956da603d42aa5f9f6f2aa115fec6",
+            "048e0956b044958d35aee99537e8119ec70dd8b2"
+        ],
+        [
+            "fbdbbb733d6a1ecb4b75abf35a128d21a3f5d94e",
+            "b3fc5239f215ba4bc29435709f9481fb2a18b979"
+        ]
+    ]
+}

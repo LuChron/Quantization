@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/word-count",
+    "testcase": "word-count",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 22.112033367156982,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "7fe9a195fc6687ad5309ee737a214b06d76aa5be",
+            "174646c350783925f0f2baa092b3d7f1beae0c34"
+        ],
+        [
+            "bb59a6fbbed179a0ca932b9dbeee11eb69e1934a",
+            "562941e686638781b288a8055a0b6b79e1d9bbac"
+        ]
+    ]
+}

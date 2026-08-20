@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 81.4574568271637,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "b894f3ea85b77de970a7e6844d77f2e4f60d82fb",
+            "dfc168aff7671a10a344005f9391a567b1c83f6e"
+        ],
+        [
+            "b3ea843f7513bcd034fe8a832e6a4ee385c267e2",
+            "26d820957e90a03a07aff4fc6fb0ee4fb20fd036"
+        ]
+    ]
+}

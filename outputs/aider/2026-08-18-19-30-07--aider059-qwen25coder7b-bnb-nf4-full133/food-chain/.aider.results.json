@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/food-chain",
+    "testcase": "food-chain",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 43.42039346694946,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "d8c1ba3cf7f9f807b46716771b4ee6205bd8b76b",
+            "77219cc482702d4fa7aef4ef893d0391e50c9387"
+        ],
+        [
+            "159b00db9d126f981db2431c689ed3b54f30bca2",
+            "832ac2d42c45efc852349ef84fad83efc2db09fa"
+        ]
+    ]
+}

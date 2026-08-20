@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/pascals-triangle",
+    "testcase": "pascals-triangle",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 23.513203859329224,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "ad3c6b5b82021927a9ca0b2d20b529a660d355c9",
+            "e4e73d4be8354b778cafce14fe7535ed332813cc"
+        ],
+        [
+            "56d1b043294037413b45c5c7a700ae35320d70ab",
+            "0f321499794ef4d5758e79eafbc2d69d16899667"
+        ]
+    ]
+}

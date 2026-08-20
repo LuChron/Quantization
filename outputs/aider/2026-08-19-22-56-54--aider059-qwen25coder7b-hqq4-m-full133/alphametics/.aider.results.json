@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/alphametics",
+    "testcase": "alphametics",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 163.3820834159851,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "bc9e2c64ddfb0d46b0ba0d0b293e2105dacd1c88",
+            "bca2716a0397ba9510049d35a630bc57cb9100e8"
+        ],
+        [
+            "92cbf15a983f12dfc58c4228c74bbc4b584de37c",
+            "b6bb53d185416eca0b656e5b4bb111629bf35cb8"
+        ]
+    ]
+}

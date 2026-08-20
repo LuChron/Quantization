@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/rail-fence-cipher",
+    "testcase": "rail-fence-cipher",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 51.31622242927551,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "d5a4d9ab5928eb6dd1d219489ae4ed31f95da861",
+            "0c2a5ceabb16e5975e88f2f32dbcd19db99d705c"
+        ],
+        [
+            "afc609275e40b530352c0230f6c1ee958de1d085",
+            "f30bf2f517f8117c635a3dedf62f01e2ab5dd25e"
+        ]
+    ]
+}

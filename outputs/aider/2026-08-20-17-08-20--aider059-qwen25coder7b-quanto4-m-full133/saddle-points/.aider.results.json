@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/saddle-points",
+    "testcase": "saddle-points",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 20.44195532798767,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "786e2f8d2482b71a01af34807cee0966d708ff40",
+            "08a69f3c7ce6d2bc5dadac2d6c3bdd648a0fb343"
+        ],
+        [
+            "c9f6f1357f0affaad2f725e549e70654ddfdf7e1",
+            "051623c94e1f8400f98e44c3bf0744aa30c8a49c"
+        ]
+    ]
+}

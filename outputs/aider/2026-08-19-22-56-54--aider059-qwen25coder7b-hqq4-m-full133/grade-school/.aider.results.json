@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/grade-school",
+    "testcase": "grade-school",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 136.94320726394653,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "4dd4ae363f654f21c111c685a965ab695f95e3e3",
+            "df01fc3d85e040635801fa3a36f6f73522e3ff7e"
+        ],
+        [
+            "e696dcc571d01489898b92be880ff4b93841a9b5",
+            "36c21045315c0cb8845d968cf11e3538893e5939"
+        ]
+    ]
+}

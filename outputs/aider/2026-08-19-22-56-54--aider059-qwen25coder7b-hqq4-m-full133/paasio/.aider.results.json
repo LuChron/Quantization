@@ -1,0 +1,35 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/paasio",
+    "testcase": "paasio",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 507.3962137699127,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "dadb64431a64cf6f79cec58b4e2d1fbedca495a8",
+            "f0b241b8abf1600671658ebedd303b528b1a7c47"
+        ],
+        [
+            "3aa84885325061591285095ea2de0fa6bea0a807",
+            "9771efecc73ab7a1c72486fd07033ad7acca806e"
+        ],
+        [
+            "bb0151f878a54880204b0dddad55f459e23dc731",
+            "66e6b7bf48e360e61cab3411097d767328f89483"
+        ]
+    ]
+}

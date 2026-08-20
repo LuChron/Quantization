@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/octal",
+    "testcase": "octal",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 17.202310800552368,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "49720c4165d893a9e865b307a27651ccf8965810",
+            "911556d037a312cc3fd2442d66d4e4e60c1373a8"
+        ],
+        [
+            "96ff7116deba1e1e7f4cad8eb8f9ec31aeeb8f25",
+            "5c1d735b02d44fc61520f2a465f78f19d0a65aa0"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/robot-simulator",
+    "testcase": "robot-simulator",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 39.7026948928833,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "a139c2c3395f470241c185dbda519bce292f69a1",
+            "ef9d9b7805542e258c5a46226174ddd5213f35df"
+        ],
+        [
+            "619f657ae941d722563dc0bb4956026018643a29",
+            "312e7978209d9adc1d9e23dd8f8ce04862f8f3d0"
+        ]
+    ]
+}

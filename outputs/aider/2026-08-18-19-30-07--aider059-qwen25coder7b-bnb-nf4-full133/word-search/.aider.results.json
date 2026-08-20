@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/word-search",
+    "testcase": "word-search",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 58.20122838020325,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "874fc300bf068ea0cdcc2b397933e5ce5f5e58af",
+            "1d88f3f48d76baaf219b7cf0fa57e8cb8dc7375d"
+        ],
+        [
+            "08b88abbc01afb06faf077d280aa7125d5724173",
+            "64373b7ac65e2f87cd77748212d03fdd79966994"
+        ]
+    ]
+}

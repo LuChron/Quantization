@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/dot-dsl",
+    "testcase": "dot-dsl",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 35.80823493003845,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "ed8c6e3f36b4ff01bf942fc1d3bc91eee9457a08",
+            "1f700397dfa7f41b9be2e4eead011970ee262aba"
+        ],
+        [
+            "dbabdded87ddfddca0e73459c7bf1093017a0017",
+            "91f97d628c5d315552db1e0c417ecebb8acc7b7a"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/poker",
+    "testcase": "poker",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 447.99872493743896,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "0e301d7caf9cc3d1f97c3b9ce925443c14dbd966",
+            "78320842f0801e76995be7f29d35df8fe8b354e8"
+        ],
+        [
+            "b702f1fdcd2452ff2a9de6be101fb3078a407138",
+            "f44e1e56c44982b3cf42b63aa2ebb9c345470ab2"
+        ],
+        [
+            "3e04cea962a628c33d0c866fdcc5621cd4d29f1d",
+            "f00e9457417e8b7f879542f4bb513ec4112feba9"
+        ]
+    ]
+}

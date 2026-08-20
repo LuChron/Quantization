@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/run-length-encoding",
+    "testcase": "run-length-encoding",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 41.23327422142029,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "67d8dfa4e53b129e30243ea3cf18ff1adeae4f3f",
+            "5f90ca944504a04b288fba47e1e2eada2cb41219"
+        ],
+        [
+            "5e956da44617295de64ef9a70056a6a5a925687b",
+            "6b3dc27746f8ef4dc2e2f72fb77b1653744193e1"
+        ]
+    ]
+}

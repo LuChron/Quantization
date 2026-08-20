@@ -1,0 +1,43 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/connect",
+    "testcase": "connect",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 137.11397242546082,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 3,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "c63939501ab94fdf50633d07e966c520774f0839",
+            "57adf025827d4084cd9da73735be468d618b1288"
+        ],
+        [
+            "8ec338325a2a3431181201737652df3b0f5f7199",
+            "4181cb455195afdade0a7e6a84054169a2283d51"
+        ],
+        [
+            "5e93955f028eeb692f899781ae83558fffda4b2d",
+            "f94793385cb24e1e6522ee1e98028ef45ecce2b5"
+        ],
+        [
+            "a643b9a305e868b01ad8448db55ea81cfd5b1d74",
+            "d3386a60601c37fd7336f597cb84404bac9320b9"
+        ],
+        [
+            "1fe51beab5df5f1d1833c72906d51d1ffd57e049",
+            "49fcc68d4f83dfe2dc125b8b7d4ea09e02d65197"
+        ]
+    ]
+}

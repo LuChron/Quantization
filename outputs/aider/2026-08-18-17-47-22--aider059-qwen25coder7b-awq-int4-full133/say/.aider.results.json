@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/say",
+    "testcase": "say",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 70.69671821594238,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "eb20d539ea002f902be8cb09ff2e44851c1e3271",
+            "8234804beb403f92ccf3cc560d6fb06a2ebff646"
+        ],
+        [
+            "185e66fa9be6d64b253289be6abb7912df7f23e9",
+            "b9420e4042bc9296013d025b7be40eae23578d7a"
+        ]
+    ]
+}

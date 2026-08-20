@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/complex-numbers",
+    "testcase": "complex-numbers",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 68.90694808959961,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "a311794c56be300541177b4ba887de2ee4ba89e5",
+            "590f4d5f4c69bada519f86cfc735183fc4e2ecda"
+        ],
+        [
+            "f98eb40afcaaf71666af58640e1af7d242b37f90",
+            "a3b0aa49afb6e1b069445beccb72781d311f87ba"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/secret-handshake",
+    "testcase": "secret-handshake",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 21.42238187789917,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "b6530ce586d747938ae95a72c846ddfd39b3521f",
+            "c2b3ea607f703398baa731ed1fefd50d23f5fcfe"
+        ],
+        [
+            "48b2d207e450a23e5109f931b2a7f8e540271fd0",
+            "5ac25f84fa44b84bf4c37282982462a82d9c9fd2"
+        ]
+    ]
+}

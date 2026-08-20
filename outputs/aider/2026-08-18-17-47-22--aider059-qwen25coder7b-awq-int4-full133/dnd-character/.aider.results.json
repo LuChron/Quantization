@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 33.76701879501343,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "9aeb83dbb81ea6962f5ea8d71a6091edcb8e7015",
+            "65c7450b277c11d55c2bf974d09191ccae1805c5"
+        ],
+        [
+            "a27ea2efe292723b8890f00b8f73ab4f46052a8c",
+            "c750afd58683d1fcea17a6e6c10f3a76ccbd2f99"
+        ]
+    ]
+}

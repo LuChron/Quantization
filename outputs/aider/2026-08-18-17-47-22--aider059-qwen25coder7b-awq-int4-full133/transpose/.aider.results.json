@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/transpose",
+    "testcase": "transpose",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 25.604269981384277,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "f862b62f51702f04aa9a385ea59ecf57468711a2",
+            "00677eda893996c5532ab2d8eda213c9b4cda835"
+        ],
+        [
+            "12d2db2aab41a45bbe2f0ea907d830d311bc1c1d",
+            "d60479c6e7b9d3c842594edbaff7d3d92122d228"
+        ]
+    ]
+}

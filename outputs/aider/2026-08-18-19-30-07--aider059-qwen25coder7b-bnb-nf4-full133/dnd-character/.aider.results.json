@@ -1,0 +1,35 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 41.8860285282135,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "3bb40d5431a411e2384259f790aafeb88d13557e",
+            "e3c75c239d31a01b101aef47f5ac158051eeaabc"
+        ],
+        [
+            "055c66ad3ef912810a7f008ff83a51f8feb4447f",
+            "5fb6282a6394a91900da525797ad4d164fd44d67"
+        ],
+        [
+            "9b2d1c2c2dd1b7ba4af1d3ba6a2e95eecc0407a5",
+            "b436ff13eb536e7206428c74c0467cf6630a523a"
+        ]
+    ]
+}

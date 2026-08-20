@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/beer-song",
+    "testcase": "beer-song",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 28.114389181137085,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "5b6fd1d5f734a9d3ae96835ad44490974d4f9e61",
+            "aa9efcc020e445d23b5fc7a826c49163afcfff3a"
+        ],
+        [
+            "b59d04426aa3762762e9d8863cec64978fafe783",
+            "2b90a55a34f323acb5506c029f735903ed728dd3"
+        ]
+    ]
+}

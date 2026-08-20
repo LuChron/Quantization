@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/satellite",
+    "testcase": "satellite",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 40.95911693572998,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "cb382654cb2a7ce368b4a17754ef5ab915f26948",
+            "45eebc2906faf866f187777f493c8747e086f6e6"
+        ],
+        [
+            "d4dba2b5b7d04c31334ec3f4455e5f148f1d6ff0",
+            "3648a53419d2848d151c1197f7fcfb39ed4b7813"
+        ]
+    ]
+}

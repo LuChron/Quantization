@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/two-bucket",
+    "testcase": "two-bucket",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 38.78054904937744,
+    "test_timeouts": 2,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "8e9e52ec600e118299b7b2089fd8bbe0a30bbf8a",
+            "ea8fd3abc923abaea86ebb88ae75f53a3b0de236"
+        ],
+        [
+            "e034a85410a6fcf87a07131f1d5a5844aa901d81",
+            "f43db56df2086b30916552a064f8d32fa574b03a"
+        ]
+    ]
+}

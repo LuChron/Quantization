@@ -1,0 +1,35 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/ocr-numbers",
+    "testcase": "ocr-numbers",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 82.73660135269165,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "58b6a21b678ec535fe9f2d0bd0f07ca1418a0afe",
+            "c9a9afb92d338a2666b884740a34a815194eb373"
+        ],
+        [
+            "c13dbbae20e8120cccfac10426756ed463368e7f",
+            "67cf5699de084c9a7c7f7203df3e4fc0945399be"
+        ],
+        [
+            "4c79279ac17a894758020d2377ab7b690d2ed4c0",
+            "ab78e6f5dc6f61bad7f0d5f22aa8088b2ce4c646"
+        ]
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/book-store",
+    "testcase": "book-store",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 276.05013060569763,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "313e11280789ed0ccbaf8f4e06d85f726e7a9768",
+            "c572fe4ff0be239e4e5417d06a225f94cbe399ea"
+        ],
+        [
+            "1c24865aec7dd829cdd08b89ab8974f7ffac9f39",
+            "d9ac1fa0ad0e09dfd89a0793e9bc560d34e96f1f"
+        ],
+        [
+            "44038c62321adfd4a5f61e40a8e268ba550f1d1f",
+            "ccc1f26d7f722994cff56bc533535a8b56849c4c"
+        ]
+    ]
+}

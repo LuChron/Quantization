@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/binary-search-tree",
+    "testcase": "binary-search-tree",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 61.58134603500366,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "c6cf6782eaa64fcfb8240d90b0df99aa062bd1ad",
+            "d1d22c7d20ebdec06626dfd82fe13f65ec3f59c1"
+        ],
+        [
+            "c435acf61d14f0f7d02668780a37a54218371cde",
+            "d0432d10919bbcb8029560fd3d5b7fca0503c9f3"
+        ]
+    ]
+}

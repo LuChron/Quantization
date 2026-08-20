@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-20-17-08-20--aider059-qwen25coder7b-quanto4-m-full133/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-Quanto4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 25.355738162994385,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "0c2151bb3f1a388ef34a9bcdf78851a5fdf651ef",
+            "c0505956a243de526c2d0dc1e5847dffa17d8c7f"
+        ],
+        [
+            "d7bfbb0142eae22a9abe68fdd8525ffce235d63e",
+            "06a02ecaa6c2d37e8a60ff41e7654bfdaf256da8"
+        ]
+    ]
+}

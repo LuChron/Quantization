@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/resistor-color-expert",
+    "testcase": "resistor-color-expert",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 61.977853298187256,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "ee4b3a25c1000ce52e403dc9658f8ec0bd5ec57f",
+            "58c3526eda26523565be41072fb11e2cb0aa12b9"
+        ],
+        [
+            "ee57f84dfe1bbe9d02211b31ba91f33848448ba0",
+            "4997f93082068156d9025fe51a68030b04c48e26"
+        ]
+    ]
+}

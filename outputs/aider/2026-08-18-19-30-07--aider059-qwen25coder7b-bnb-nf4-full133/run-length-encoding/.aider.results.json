@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/run-length-encoding",
+    "testcase": "run-length-encoding",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 35.02979564666748,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "7d4c32f79c781282c458e0a93722eafb9afba604",
+            "561a9430437dd5fd97eb42fd4524db359853f04a"
+        ],
+        [
+            "d9ddd13708e5c0aac8052e5d55cd6bd5f1bcb8fa",
+            "45c51e82f2fc8096c73456b5e8a54a0ee0cf8289"
+        ]
+    ]
+}

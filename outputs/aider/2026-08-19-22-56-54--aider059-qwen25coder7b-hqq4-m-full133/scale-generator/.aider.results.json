@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-19-22-56-54--aider059-qwen25coder7b-hqq4-m-full133/scale-generator",
+    "testcase": "scale-generator",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-HQQ4-M",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 191.07898688316345,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "3f3f9d2460ba1c4cd8667cdfd60d68a919afa94a",
+            "25116bb5aa6bd7e317d323c64bf9e43f3a5c2af2"
+        ],
+        [
+            "b4fd962d69f8c6818c3f546051de5e8996ac13a5",
+            "670c301366c85fc550ace811fb6b098cb1d68621"
+        ]
+    ]
+}

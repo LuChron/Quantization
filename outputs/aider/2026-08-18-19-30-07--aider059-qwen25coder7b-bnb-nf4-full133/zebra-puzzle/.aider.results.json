@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/zebra-puzzle",
+    "testcase": "zebra-puzzle",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 76.8693175315857,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "c6b239f0de2d774f566a963afb43d6d80b3d498b",
+            "0fdb1b71427851c94c67b7ccef4cab0c72de7b52"
+        ],
+        [
+            "8f2d115e2f9e2854f4c90fdbf80752b31e5807b3",
+            "0d67cae5880ef39b7a83c7335ec34a3e4e3f9c26"
+        ]
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/bank-account",
+    "testcase": "bank-account",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 36.63412880897522,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "962ff91b70f1695802ca0b25388b5abbd2c2cc2c",
+            "2dae73a31a85ede4d3e025a83e199bae76a18897"
+        ],
+        [
+            "05492d0eb1afd6a3514c7bce95c77dbd9a65530c",
+            "6fc76b32745119ad7a7b723edd0932f6347c1545"
+        ]
+    ]
+}

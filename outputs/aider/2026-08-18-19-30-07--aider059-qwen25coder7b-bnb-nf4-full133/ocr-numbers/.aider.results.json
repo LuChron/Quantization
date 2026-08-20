@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-19-30-07--aider059-qwen25coder7b-bnb-nf4-full133/ocr-numbers",
+    "testcase": "ocr-numbers",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-BNB-NF4",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 45.48308539390564,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "634d0ba6a7fb19fb0adc771ff9d871f1c90715d3",
+            "34c7ef7d485ba7ecceff3f25822e73f23f95b75c"
+        ],
+        [
+            "c7f8a9b91a4f21b6db6b8526233ed7789f5f756c",
+            "5889538d8ee964c1678449df7b1b34f2e52e2b58"
+        ]
+    ]
+}

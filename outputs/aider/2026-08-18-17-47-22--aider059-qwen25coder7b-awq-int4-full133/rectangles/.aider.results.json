@@ -1,0 +1,31 @@
+{
+    "testdir": "/tmp/aider-benchmark/2026-08-18-17-47-22--aider059-qwen25coder7b-awq-int4-full133/rectangles",
+    "testcase": "rectangles",
+    "model": "openai/Qwen2.5-Coder-7B-Instruct-AWQ",
+    "edit_format": "whole",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 36.76587128639221,
+    "test_timeouts": 0,
+    "commit_hash": "7729974",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "chat_hashes": [
+        [
+            "5c1804a4a43a8bc4ce56dedd11a3fec8965bebee",
+            "4858d311410d87f823654860292cad96745b49b8"
+        ],
+        [
+            "f28bdee38be44e610f8a90033b1d3acaa1b1e4fe",
+            "6a83c7ecb43919e895f36ba0fc73dd2e7d3a976c"
+        ]
+    ]
+}
